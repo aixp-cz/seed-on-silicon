@@ -1,0 +1,40 @@
+Info:                          Sink core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.S0
+Info:                          Defined in:
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.27  7.94 Source core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.O
+Info:    routing  0.40  8.34 Net core.rf_ram.rdata_DFF_Q_D (6,6) -> (5,6)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_passthrough_lut$.I3
+Info:      logic  0.37  8.71 Source core.rf_ram.rdata_DFF_Q_passthrough_lut$.F
+Info:    routing  0.00  8.71 Net core.rf_ram.rdata_DFF_Q$conn$D (5,6) -> (5,6)
+Info:                          Sink core.rf_ram.rdata_DFF_Q.D
+Info:      setup  0.04  8.74 Source core.rf_ram.rdata_DFF_Q.D
+Info: 3.23 ns logic, 5.52 ns routing
+
+Info: Max frequency for clock 'core.cpu.cpu.alu.clk': 114.36 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 74589,  75005) |+
+Info: [ 75005,  75421) |+
+Info: [ 75421,  75837) |**+
+Info: [ 75837,  76253) |***************+
+Info: [ 76253,  76669) |***+
+Info: [ 76669,  77085) |*****+
+Info: [ 77085,  77501) |********+
+Info: [ 77501,  77917) |********+
+Info: [ 77917,  78333) |**************************+
+Info: [ 78333,  78749) |******************************************+
+Info: [ 78749,  79165) |************************+
+Info: [ 79165,  79581) |*************+
+Info: [ 79581,  79997) |**************************************************+
+Info: [ 79997,  80413) |******************************************+
+Info: [ 80413,  80829) |****************************+
+Info: [ 80829,  81245) |***************+
+Info: [ 81245,  81661) |*************************+
+Info: [ 81661,  82077) |*************************+
+Info: [ 82077,  82493) |************************************************************ 
+Info: [ 82493,  82909) |*******************************+
+
+Info: Program finished normally.

@@ -1,0 +1,6 @@
+N=  3 net=net_22502 LC=3.802 spoje=5.283 T=18.170 ns F=55.04 MHz hops={'LocalMux': 3, 'InMux': 3, 'LogicCell40': 3}
+N=  5 net=net_18549 LC=6.106 spoje=8.805 T=29.822 ns F=33.53 MHz hops={'LocalMux': 5, 'InMux': 5, 'CascadeMux': 2, 'LogicCell40': 5}
+N=  9 net=net_14348 LC=10.146 spoje=15.849 T=51.990 ns F=19.23 MHz hops={'LocalMux': 9, 'InMux': 9, 'LogicCell40': 9, 'CascadeMux': 1}
+N= 17 net=net_14716 LC=18.820 spoje=30.586 T=98.812 ns F=10.12 MHz hops={'LocalMux': 17, 'InMux': 17, 'CascadeMux': 5, 'LogicCell40': 17, 'Odrv4': 1}
+N= 33 net=net_5202 LC=39.564 spoje=58.762 T=196.652 ns F=5.09 MHz hops={'LocalMux': 33, 'InMux': 33, 'LogicCell40': 33, 'CascadeMux': 9, 'Odrv4': 1}
+N= 65 net=net_10539 LC=77.608 spoje=114.465 T=384.146 ns F=2.60 MHz hops={'LocalMux': 65, 'InMux': 65, 'LogicCell40': 65, 'CascadeMux': 10}

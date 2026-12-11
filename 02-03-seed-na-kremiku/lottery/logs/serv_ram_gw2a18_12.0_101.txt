@@ -1,0 +1,40 @@
+Info:                          Sink core.cpu.arbiter.i_wb_cpu_ibus_adr_DFFRE_Q_31_D_MUX2_LUT5_O.S0
+Info:                          Defined in:
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.27  7.70 Source core.cpu.arbiter.i_wb_cpu_ibus_adr_DFFRE_Q_31_D_MUX2_LUT5_O.O
+Info:    routing  0.91  8.61 Net core.cpu.arbiter.i_wb_cpu_ibus_adr_DFFRE_Q_31_D (15,7) -> (15,7)
+Info:                          Sink core.cpu.arbiter.i_wb_cpu_ibus_adr_DFFRE_Q_31_passthrough_lut$.I3
+Info:      logic  0.37  8.98 Source core.cpu.arbiter.i_wb_cpu_ibus_adr_DFFRE_Q_31_passthrough_lut$.F
+Info:    routing  0.00  8.98 Net core.cpu.arbiter.i_wb_cpu_ibus_adr_DFFRE_Q_31$conn$D (15,7) -> (15,7)
+Info:                          Sink core.cpu.arbiter.i_wb_cpu_ibus_adr_DFFRE_Q_31.D
+Info:      setup  0.04  9.02 Source core.cpu.arbiter.i_wb_cpu_ibus_adr_DFFRE_Q_31.D
+Info: 3.60 ns logic, 5.42 ns routing
+
+Info: Max frequency for clock 'core.cpu.cpu.alu.clk': 110.91 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 74317,  74747) |**+
+Info: [ 74747,  75177) |+
+Info: [ 75177,  75607) |****+
+Info: [ 75607,  76037) |********+
+Info: [ 76037,  76467) |********** 
+Info: [ 76467,  76897) |***+
+Info: [ 76897,  77327) |****+
+Info: [ 77327,  77757) |****************************************+
+Info: [ 77757,  78187) |**********+
+Info: [ 78187,  78617) |***************+
+Info: [ 78617,  79047) |*********************+
+Info: [ 79047,  79477) |************************************+
+Info: [ 79477,  79907) |*****************************************+
+Info: [ 79907,  80337) |*********************************+
+Info: [ 80337,  80767) |*****************************************+
+Info: [ 80767,  81197) |**********************+
+Info: [ 81197,  81627) |********************+
+Info: [ 81627,  82057) |**************************************** 
+Info: [ 82057,  82487) |************************************************************ 
+Info: [ 82487,  82917) |*************************************+
+
+Info: Program finished normally.

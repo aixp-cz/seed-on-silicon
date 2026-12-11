@@ -1,0 +1,99 @@
+
+6. Printing statistics.
+
+=== $paramod\lot_shift\W=s32'00000000000000000000000001100100 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+      102 wire bits
+        3 public wires
+      102 public wire bits
+        3 ports
+      102 port bits
+      100 cells
+      100   SB_DFF
+
+=== $paramod\lot_xor_tree\W=s32'00000000000000000000000011110011 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       72 wires
+      632 wire bits
+       72 public wires
+      632 public wire bits
+        3 ports
+      245 port bits
+      136 cells
+       32   SB_DFF
+      104   SB_LUT4
+
+=== picorv32 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1711 wires
+     4672 wire bits
+     1711 public wires
+     4672 public wire bits
+       27 ports
+      409 port bits
+     2543 cells
+      339   SB_CARRY
+      115   SB_DFF
+      216   SB_DFFE
+      196   SB_DFFESR
+        3   SB_DFFESS
+       67   SB_DFFSR
+     1603   SB_LUT4
+        4   SB_RAM40_4K
+
+=== top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       21 wires
+      346 wire bits
+       21 public wires
+      346 public wire bits
+        3 ports
+        3 port bits
+        3 submodules
+        1   $paramod\lot_shift\W=s32'00000000000000000000000001100100
+        1   $paramod\lot_xor_tree\W=s32'00000000000000000000000011110011
+        1   picorv32
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+     2779 top
+      100 $paramod\lot_shift\W=s32'00000000000000000000000001100100
+      136 $paramod\lot_xor_tree\W=s32'00000000000000000000000011110011
+     2543 picorv32
+
+        +----------Count including submodules.
+        | 
+     1807 wires
+     5752 wire bits
+     1807 public wires
+     5752 public wire bits
+       36 ports
+      759 port bits
+        - memories
+        - memory bits
+        - processes
+     2779 cells
+      339   SB_CARRY
+      247   SB_DFF
+      216   SB_DFFE
+      196   SB_DFFESR
+        3   SB_DFFESS
+       67   SB_DFFSR
+     1707   SB_LUT4
+        4   SB_RAM40_4K
+        3 submodules
+        1   $paramod\lot_shift\W=s32'00000000000000000000000001100100
+        1   $paramod\lot_xor_tree\W=s32'00000000000000000000000011110011
+        1   picorv32
+

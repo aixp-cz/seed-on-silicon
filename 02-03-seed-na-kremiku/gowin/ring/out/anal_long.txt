@@ -1,0 +1,15 @@
+ref: {'PLL': (102600.01612903226, 0.17912053649486762, 372), 'C27': (27000, 0.0, 372)}
+M=Z (vse vypnuto): pocet 276 max F 0
+vypnute kruhy v rezimu jeden-po-druhem: pocet 1400 max F 0
+N= 3 jeden:   309.529 MHz sd 252.5 kHz n=46 | vse:   309.859 sd  47.7 n=46 | (vse-jeden)/jeden  +1067 ppm | T_mer   3.231 ns T_mod   3.304 ns model/mer 1.023 | drift posl.1/3-prvni 1/3 -20 ppm
+N= 5 jeden:   179.745 MHz sd 224.8 kHz n=46 | vse:   179.906 sd  21.8 n=46 | (vse-jeden)/jeden   +900 ppm | T_mer   5.563 ns T_mod   5.940 ns model/mer 1.068 | drift posl.1/3-prvni 1/3 +184 ppm
+N= 9 jeden:    95.098 MHz sd 142.6 kHz n=47 | vse:    95.020 sd  11.8 n=46 | (vse-jeden)/jeden   -818 ppm | T_mer  10.516 ns T_mod  10.844 ns model/mer 1.031 | drift posl.1/3-prvni 1/3 +1331 ppm
+N=17 jeden:    49.685 MHz sd   5.9 kHz n=47 | vse:    49.659 sd   5.6 n=46 | (vse-jeden)/jeden   -533 ppm | T_mer  20.127 ns T_mod  20.810 ns model/mer 1.034 | drift posl.1/3-prvni 1/3 -13 ppm
+N=33 jeden:    24.149 MHz sd  12.8 kHz n=47 | vse:    24.159 sd   3.1 n=46 | (vse-jeden)/jeden   +405 ppm | T_mer  41.409 ns T_mod  44.354 ns model/mer 1.071 | drift posl.1/3-prvni 1/3 -83 ppm
+N=65 jeden:    12.203 MHz sd   2.5 kHz n=47 | vse:    12.196 sd   1.6 n=46 | (vse-jeden)/jeden   -576 ppm | T_mer  81.949 ns T_mod  85.486 ns model/mer 1.043 | drift posl.1/3-prvni 1/3 -76 ppm
+mereni: T = -0.903 + 1.2743*N ns, max odchylka od primky 0.634 ns; na stupen 637 ps (= b/2)
+  bez N=3: T = -1.042 + 1.2773*N ns, max odch. 0.546
+model: T = -0.901 + 1.3344*N ns, max odchylka od primky 1.219 ns; na stupen 667 ps (= b/2)
+  bez N=3: T = -0.991 + 1.3363*N ns, max odch. 1.246
+model LUT: 2*sum = 0.000 + 0.8920*N ns
+model spoj: 2*sum = -0.901 + 0.4424*N ns

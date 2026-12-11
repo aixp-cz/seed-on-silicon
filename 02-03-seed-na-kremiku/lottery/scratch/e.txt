@@ -1,0 +1,16 @@
+
+8. Printing statistics.
+
+=== top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       33 wires
+      719 wire bits
+       33 public wires
+      719 public wire bits
+        3 ports
+        3 port bits
+        3 cells
+        3   $scopeinfo
+

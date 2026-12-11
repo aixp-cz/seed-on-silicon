@@ -1,0 +1,13 @@
+alfa(LUT)=1.041 beta(spoj)=0.766  => LUT 464 ps/stupen, spoje x0.77
+ring     N= 3 T_mer   3.231 T_mod   3.304 mod/mer 1.023 fit   3.268 (+1.2 %)
+ring     N= 5 T_mer   5.563 T_mod   5.940 mod/mer 1.068 fit   5.779 (+3.9 %)
+ring     N= 9 T_mer  10.516 T_mod  10.844 mod/mer 1.031 fit  10.518 (+0.0 %)
+ring     N=17 T_mer  20.127 T_mod  20.810 mod/mer 1.034 fit  20.118 (-0.0 %)
+ring     N=33 T_mer  41.409 T_mod  44.354 mod/mer 1.071 fit  42.085 (+1.6 %)
+ring     N=65 T_mer  81.949 T_mod  85.486 mod/mer 1.043 fit  81.455 (-0.6 %)
+ring_s2  N= 3 T_mer   3.341 T_mod   3.422 mod/mer 1.024 fit   3.358 (+0.5 %)
+ring_s2  N= 5 T_mer   5.570 T_mod   5.862 mod/mer 1.052 fit   5.719 (+2.7 %)
+ring_s2  N= 9 T_mer  12.183 T_mod  13.158 mod/mer 1.080 fit  12.291 (+0.9 %)
+ring_s2  N=17 T_mer  21.640 T_mod  22.908 mod/mer 1.059 fit  21.725 (+0.4 %)
+ring_s2  N=33 T_mer  40.393 T_mod  41.912 mod/mer 1.038 fit  40.214 (-0.4 %)
+ring_s2  N=65 T_mer  77.632 T_mod  80.726 mod/mer 1.040 fit  77.808 (+0.2 %)

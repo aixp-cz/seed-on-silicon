@@ -1,0 +1,3 @@
+set_io clk 35
+set_io din 4
+set_io dout 6

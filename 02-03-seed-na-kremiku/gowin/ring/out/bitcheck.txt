@@ -1,0 +1,6 @@
+N=3: kruh v bitstreamu ma 3 LUT, uzavren=True, jednoznacny=True, INIT: ['5555', '7777'] (1x NAND), LUT == BEL z pnr.json: True
+N=5: kruh v bitstreamu ma 5 LUT, uzavren=True, jednoznacny=True, INIT: ['5555', '7777'] (1x NAND), LUT == BEL z pnr.json: True
+N=9: kruh v bitstreamu ma 9 LUT, uzavren=True, jednoznacny=True, INIT: ['5555', '7777'] (1x NAND), LUT == BEL z pnr.json: True
+N=17: kruh v bitstreamu ma 17 LUT, uzavren=True, jednoznacny=True, INIT: ['5555', '7777'] (1x NAND), LUT == BEL z pnr.json: True
+N=33: kruh v bitstreamu ma 33 LUT, uzavren=True, jednoznacny=True, INIT: ['5555', '7777'] (1x NAND), LUT == BEL z pnr.json: True
+N=65: kruh v bitstreamu ma 65 LUT, uzavren=True, jednoznacny=True, INIT: ['5555', '7777'] (1x NAND), LUT == BEL z pnr.json: True

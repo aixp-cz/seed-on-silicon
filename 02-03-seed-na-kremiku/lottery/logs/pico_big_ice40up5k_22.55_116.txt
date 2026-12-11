@@ -1,0 +1,40 @@
+
+Info: Placed 3 cells based on constraints.
+Info: Creating initial analytic placement for 3110 cells, random placement wirelen = 87800.
+Info:     at initial placer iter 0, wirelen = 1954
+Info:     at initial placer iter 1, wirelen = 1847
+Info:     at initial placer iter 2, wirelen = 1844
+Info:     at initial placer iter 3, wirelen = 1848
+Info: Running main analytical placer, max placement attempts per cell = 1793618.
+Info:     at iteration #1, type ALL: wirelen solved = 1846, spread = 32444, legal = 34303; time = 0.46s
+Info:     at iteration #2, type ALL: wirelen solved = 1945, spread = 28398, legal = 29224; time = 0.16s
+Info:     at iteration #3, type ALL: wirelen solved = 2627, spread = 26704, legal = 27792; time = 0.12s
+Info:     at iteration #4, type ALL: wirelen solved = 3770, spread = 22654, legal = 23965; time = 0.11s
+Info:     at iteration #5, type ALL: wirelen solved = 4872, spread = 21518, legal = 23064; time = 0.13s
+Info:     at iteration #6, type ALL: wirelen solved = 5752, spread = 20909, legal = 22446; time = 0.48s
+Info:     at iteration #7, type ALL: wirelen solved = 6802, spread = 20039, legal = 21520; time = 0.13s
+Info:     at iteration #8, type ALL: wirelen solved = 7340, spread = 18420, legal = 19692; time = 0.14s
+Info:     at iteration #9, type ALL: wirelen solved = 7745, spread = 18380, legal = 19754; time = 0.13s
+Info:     at iteration #10, type ALL: wirelen solved = 8589, spread = 17244, legal = 18770; time = 0.13s
+Info:     at iteration #11, type ALL: wirelen solved = 8786, spread = 17150, legal = 18333; time = 0.13s
+Info:     at iteration #12, type ALL: wirelen solved = 9215, spread = 16521, legal = 18026; time = 0.12s
+Info:     at iteration #13, type ALL: wirelen solved = 9560, spread = 16168, legal = 17656; time = 0.11s
+Info:     at iteration #14, type ALL: wirelen solved = 10081, spread = 16506, legal = 18090; time = 0.12s
+Info:     at iteration #15, type ALL: wirelen solved = 10272, spread = 15790, legal = 17499; time = 0.11s
+Info:     at iteration #16, type ALL: wirelen solved = 10177, spread = 16543, legal = 17939; time = 0.15s
+Info:     at iteration #17, type ALL: wirelen solved = 11022, spread = 15855, legal = 17447; time = 0.12s
+Info:     at iteration #18, type ALL: wirelen solved = 10884, spread = 16105, legal = 17656; time = 0.10s
+Info:     at iteration #19, type ALL: wirelen solved = 11228, spread = 15821, legal = 17797; time = 0.10s
+Info:     at iteration #20, type ALL: wirelen solved = 11247, spread = 16533, legal = 17907; time = 0.11s
+Info:     at iteration #21, type ALL: wirelen solved = 11862, spread = 16079, legal = 17528; time = 0.10s
+Info:     at iteration #22, type ALL: wirelen solved = 11936, spread = 16015, legal = 17470; time = 0.11s
+Info: HeAP Placer Time: 4.84s
+Info:   of which solving equations: 2.57s
+Info:   of which spreading cells: 0.25s
+Info:   of which strict legalisation: 0.94s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 1115, wirelen = 17447
+Info:   at iteration #5: temp = 0.000000, timing cost = 1055, wirelen = 15044
+Info:   at iteration #10: temp = 0.000000, timing cost = 1000, wirelen = 14358
+Info:   at iteration #15: temp = 0.000000, timing cost = 969, wirelen = 14079

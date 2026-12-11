@@ -1,0 +1,67 @@
+// Reading input .pcf file..
+// Reading input .asc file..
+// Reading 5k chipdb file..
+// Creating timing netlist..
+
+icetime topological timing analysis report
+==========================================
+
+Report for net_14348:
+---------------------
+
+        loop-start at net_14348
+        t1149 (LocalMux) I -> O: 1.099 ns
+        inmux_3_26_18220_18287 (InMux) I -> O: 0.662 ns
+        lc40_3_26_6 (LogicCell40) in1 -> lcout: 1.232 ns
+1000023.363 ns net_14351 (r2.s[6])
+        t1152 (LocalMux) I -> O: 1.099 ns
+        inmux_2_26_14416_14446 (InMux) I -> O: 0.662 ns
+        lc40_2_26_4 (LogicCell40) in3 -> lcout: 0.874 ns
+1000025.999 ns net_10393 (r2.s[7])
+        t931 (LocalMux) I -> O: 1.099 ns
+        inmux_2_26_14414_14456 (InMux) I -> O: 0.662 ns
+        lc40_2_26_6 (LogicCell40) in1 -> lcout: 1.232 ns
+1000002.993 ns net_10395 (r2.o)
+        t932 (LocalMux) I -> O: 1.099 ns
+        inmux_3_26_18231_18256 (InMux) I -> O: 0.662 ns
+        lc40_3_26_1 (LogicCell40) in0 -> lcout: 1.285 ns
+1000006.040 ns net_14346 (r2.s[0])
+        t1147 (LocalMux) I -> O: 1.099 ns
+        inmux_3_26_18242_18250 (InMux) I -> O: 0.662 ns
+        lc40_3_26_0 (LogicCell40) in0 -> lcout: 1.285 ns
+1000009.086 ns net_14345 (r2.s[1])
+        t1146 (LocalMux) I -> O: 1.099 ns
+        inmux_3_26_18225_18265 (InMux) I -> O: 0.662 ns
+        lc40_3_26_2 (LogicCell40) in3 -> lcout: 0.874 ns
+1000011.721 ns net_14347 (r2.s[2])
+        t1148 (LocalMux) I -> O: 1.099 ns
+        inmux_3_26_18243_18280 (InMux) I -> O: 0.662 ns
+        lc40_3_26_5 (LogicCell40) in0 -> lcout: 1.285 ns
+1000014.768 ns net_14350 (r2.s[3])
+        t1151 (LocalMux) I -> O: 1.099 ns
+        inmux_3_26_18230_18276 (InMux) I -> O: 0.662 ns
+        t126 (CascadeMux) I -> O: 0.000 ns
+        lc40_3_26_4 (LogicCell40) in2 -> lcout: 1.205 ns
+1000017.734 ns net_14349 (r2.s[4])
+        t1150 (LocalMux) I -> O: 1.099 ns
+        inmux_3_26_18237_18271 (InMux) I -> O: 0.662 ns
+        lc40_3_26_3 (LogicCell40) in3 -> lcout: 0.874 ns
+1000020.370 ns net_14348 (r2.s[5])
+        t1149 (LocalMux) I [setup]: 0.000 ns
+1000020.370 ns seg_3_26_local_g0_3_18220
+
+Resolvable net names on path:
+1000020.370 ns ..1000022.132 ns r2.s[5]
+1000023.363 ns ..1000025.125 ns r2.s[6]
+1000025.999 ns ..1000001.762 ns r2.s[7]
+1000002.993 ns ..1000004.755 ns r2.o
+1000006.040 ns ..1000007.801 ns r2.s[0]
+1000009.086 ns ..1000010.847 ns r2.s[1]
+1000011.721 ns ..1000013.483 ns r2.s[2]
+1000014.768 ns ..1000016.529 ns r2.s[3]
+1000017.734 ns ..1000019.496 ns r2.s[4]
+1000020.370 ns ..1000020.370 ns r2.s[5]
+
+Total number of logic levels: 9
+Total path delay: 1000020.37 ns (0.00 MHz)
+

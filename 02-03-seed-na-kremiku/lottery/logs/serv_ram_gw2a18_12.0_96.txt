@@ -1,0 +1,40 @@
+Info:                          Sink core.rf_ram.rdata_DFF_Q_1_D_MUX2_LUT7_O.I0
+Info:                          Defined in:
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:163.9-163.11
+Info:      logic  0.10  7.85 Source core.rf_ram.rdata_DFF_Q_1_D_MUX2_LUT7_O.O
+Info:    routing  0.40  8.25 Net core.rf_ram.rdata_DFF_Q_1_D (3,1) -> (1,1)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_1_passthrough_lut$.I3
+Info:      logic  0.37  8.62 Source core.rf_ram.rdata_DFF_Q_1_passthrough_lut$.F
+Info:    routing  0.00  8.62 Net core.rf_ram.rdata_DFF_Q_1$conn$D (1,1) -> (1,1)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_1.D
+Info:      setup  0.04  8.66 Source core.rf_ram.rdata_DFF_Q_1.D
+Info: 3.53 ns logic, 5.13 ns routing
+
+Info: Max frequency for clock 'core.cpu.cpu.alu.clk': 115.51 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 74676,  75088) |*+
+Info: [ 75088,  75500) |+
+Info: [ 75500,  75912) |*****+
+Info: [ 75912,  76324) |**********+
+Info: [ 76324,  76736) |*********+
+Info: [ 76736,  77148) |**+
+Info: [ 77148,  77560) |*********+
+Info: [ 77560,  77972) |*************************+
+Info: [ 77972,  78384) |****************************+
+Info: [ 78384,  78796) |****************************+
+Info: [ 78796,  79208) |*******************+
+Info: [ 79208,  79620) |********************+
+Info: [ 79620,  80032) |*********************************************************+
+Info: [ 80032,  80444) |***********************************************+
+Info: [ 80444,  80856) |****************+
+Info: [ 80856,  81268) |******************+
+Info: [ 81268,  81680) |***********+
+Info: [ 81680,  82092) |************************************************************ 
+Info: [ 82092,  82504) |***************************************************+
+Info: [ 82504,  82916) |***********************************+
+
+Info: Program finished normally.

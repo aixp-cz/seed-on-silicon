@@ -1,0 +1,41 @@
+
+10. Printing statistics.
+
+=== top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      927 wires
+     6544 wire bits
+      200 public wires
+     2586 public wire bits
+        3 ports
+        3 port bits
+        1 memories
+     1024 memory bits
+      916 cells
+        9   $add
+        3   $and
+      115   $dff
+      183   $eq
+        1   $ge
+       92   $logic_and
+       55   $logic_not
+       33   $logic_or
+        2   $lt
+        2   $memrd
+        1   $memwr_v2
+      304   $mux
+        2   $not
+        2   $or
+       51   $pmux
+        1   $reduce_and
+        3   $reduce_bool
+       14   $reduce_or
+       32   $reduce_xor
+        3   $scopeinfo
+        2   $shl
+        1   $sshr
+        4   $sub
+        1   $xor
+

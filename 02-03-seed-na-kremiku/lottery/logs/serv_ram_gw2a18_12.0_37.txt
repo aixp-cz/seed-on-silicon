@@ -1,0 +1,40 @@
+Info:                          Sink core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.S0
+Info:                          Defined in:
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.27  8.01 Source core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.O
+Info:    routing  0.74  8.74 Net core.rf_ram.rdata_DFF_Q_D (9,1) -> (4,1)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_passthrough_lut$.I3
+Info:      logic  0.37  9.11 Source core.rf_ram.rdata_DFF_Q_passthrough_lut$.F
+Info:    routing  0.00  9.12 Net core.rf_ram.rdata_DFF_Q$conn$D (4,1) -> (4,1)
+Info:                          Sink core.rf_ram.rdata_DFF_Q.D
+Info:      setup  0.04  9.15 Source core.rf_ram.rdata_DFF_Q.D
+Info: 3.53 ns logic, 5.62 ns routing
+
+Info: Max frequency for clock 'core.cpu.cpu.alu.clk': 109.28 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 74182,  74619) |+
+Info: [ 74619,  75056) | 
+Info: [ 75056,  75493) |*****+
+Info: [ 75493,  75930) |**********+
+Info: [ 75930,  76367) |********+
+Info: [ 76367,  76804) |***+
+Info: [ 76804,  77241) |***+
+Info: [ 77241,  77678) |************************* 
+Info: [ 77678,  78115) |**************************+
+Info: [ 78115,  78552) |***********+
+Info: [ 78552,  78989) |**************************+
+Info: [ 78989,  79426) |************************+
+Info: [ 79426,  79863) |***********************+
+Info: [ 79863,  80300) |**************************+
+Info: [ 80300,  80737) |************************************************************ 
+Info: [ 80737,  81174) |****************************+
+Info: [ 81174,  81611) |**********************+
+Info: [ 81611,  82048) |**************************************** 
+Info: [ 82048,  82485) |****************************************************+
+Info: [ 82485,  82922) |*********************************** 
+
+Info: Program finished normally.

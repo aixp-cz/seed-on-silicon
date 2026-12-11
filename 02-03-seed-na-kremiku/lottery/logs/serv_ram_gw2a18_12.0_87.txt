@@ -1,0 +1,40 @@
+Info:                          Sink core.rf_ram.rdata_DFF_Q_1_D_MUX2_LUT7_O.S0
+Info:                          Defined in:
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.27  7.97 Source core.rf_ram.rdata_DFF_Q_1_D_MUX2_LUT7_O.O
+Info:    routing  0.64  8.61 Net core.rf_ram.rdata_DFF_Q_1_D (2,2) -> (2,6)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_1_passthrough_lut$.I3
+Info:      logic  0.37  8.98 Source core.rf_ram.rdata_DFF_Q_1_passthrough_lut$.F
+Info:    routing  0.00  8.99 Net core.rf_ram.rdata_DFF_Q_1$conn$D (2,6) -> (2,6)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_1.D
+Info:      setup  0.04  9.02 Source core.rf_ram.rdata_DFF_Q_1.D
+Info: 3.72 ns logic, 5.30 ns routing
+
+Info: Max frequency for clock 'core.cpu.cpu.alu.clk': 110.83 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 74310,  74740) |+
+Info: [ 74740,  75170) |+
+Info: [ 75170,  75600) |**+
+Info: [ 75600,  76030) |*****+
+Info: [ 76030,  76460) |*************+
+Info: [ 76460,  76890) |******+
+Info: [ 76890,  77320) |***+
+Info: [ 77320,  77750) |**********+
+Info: [ 77750,  78180) |*****************+
+Info: [ 78180,  78610) |*******************************************+
+Info: [ 78610,  79040) |*************************************+
+Info: [ 79040,  79470) |******************+
+Info: [ 79470,  79900) |***************+
+Info: [ 79900,  80330) |***************************************+
+Info: [ 80330,  80760) |****************************************************+
+Info: [ 80760,  81190) |*******************************************+
+Info: [ 81190,  81620) |***********************+
+Info: [ 81620,  82050) |***************************************+
+Info: [ 82050,  82480) |************************************************************ 
+Info: [ 82480,  82910) |****************************************+
+
+Info: Program finished normally.

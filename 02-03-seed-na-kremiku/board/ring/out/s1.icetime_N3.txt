@@ -1,0 +1,36 @@
+// Reading input .pcf file..
+// Reading input .asc file..
+// Reading 5k chipdb file..
+// Creating timing netlist..
+
+icetime topological timing analysis report
+==========================================
+
+Report for net_22502:
+---------------------
+
+        loop-start at net_22502
+        t1743 (LocalMux) I -> O: 1.099 ns
+        inmux_5_30_26398_26428 (InMux) I -> O: 0.662 ns
+        lc40_5_30_4 (LogicCell40) in0 -> lcout: 1.285 ns
+1000003.046 ns net_22503 (r0.s[0])
+        t1744 (LocalMux) I -> O: 1.099 ns
+        inmux_5_30_26391_26435 (InMux) I -> O: 0.662 ns
+        lc40_5_30_5 (LogicCell40) in1 -> lcout: 1.232 ns
+1000006.040 ns net_22504 (r0.s[1])
+        t1745 (LocalMux) I -> O: 1.099 ns
+        inmux_5_30_26376_26422 (InMux) I -> O: 0.662 ns
+        lc40_5_30_3 (LogicCell40) in0 -> lcout: 1.285 ns
+1000009.086 ns net_22502 (r0.o)
+        t1743 (LocalMux) I [setup]: 0.000 ns
+1000009.086 ns seg_5_30_local_g3_3_26398
+
+Resolvable net names on path:
+1000009.086 ns ..1000001.762 ns r0.o
+1000003.046 ns ..1000004.808 ns r0.s[0]
+1000006.040 ns ..1000007.801 ns r0.s[1]
+1000009.086 ns ..1000009.086 ns r0.o
+
+Total number of logic levels: 3
+Total path delay: 1000009.09 ns (0.00 MHz)
+

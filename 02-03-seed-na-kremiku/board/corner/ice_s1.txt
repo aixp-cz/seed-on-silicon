@@ -1,0 +1,140 @@
+// Reading input .pcf file..
+// Reading input .asc file..
+// Reading 5k chipdb file..
+// Creating timing netlist..
+
+icetime topological timing analysis report
+==========================================
+
+Report for critical path:
+-------------------------
+
+        lc40_7_9_3 (LogicCell40) [clk] -> lcout: 1.491 ns
+     1.491 ns net_27382 (di[3])
+        t1922 (LocalMux) I -> O: 1.099 ns
+        inmux_8_8_34554_34596 (InMux) I -> O: 0.662 ns
+        lc40_8_8_6 (LogicCell40) in0 -> lcout: 1.285 ns
+     4.537 ns net_30661 (dig[22]_SB_LUT4_I3_O[0])
+        odrv_8_8_30661_33882 (Odrv12) I -> O: 1.232 ns
+        t2247 (LocalMux) I -> O: 1.099 ns
+        inmux_8_14_35281_35300 (InMux) I -> O: 0.662 ns
+        t385 (CascadeMux) I -> O: 0.000 ns
+        lc40_8_14_0 (LogicCell40) in2 -> lcout: 1.205 ns
+     8.735 ns net_31393 (dig[26]_SB_LUT4_I1_1_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_1_I3[1])
+        t2462 (LocalMux) I -> O: 1.099 ns
+        inmux_8_13_35142_35177 (InMux) I -> O: 0.662 ns
+        t378 (CascadeMux) I -> O: 0.000 ns
+        lc40_8_13_0 (LogicCell40) in2 -> lcout: 1.205 ns
+    11.702 ns net_31270 (v_SB_DFFE_Q_19_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[2])
+        t2453 (LocalMux) I -> O: 1.099 ns
+        inmux_7_13_31335_31369 (InMux) I -> O: 0.662 ns
+        lc40_7_13_4 (LogicCell40) in1 -> carryout: 0.675 ns
+    14.139 ns net_31367 (v_SB_DFFE_Q_18_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[3])
+        lc40_7_13_5 (LogicCell40) carryin -> carryout: 0.278 ns
+    14.417 ns net_31373 (v_SB_DFFE_Q_17_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[3])
+        lc40_7_13_6 (LogicCell40) carryin -> carryout: 0.278 ns
+    14.695 ns net_31379 (v_SB_DFFE_Q_16_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[3])
+        lc40_7_13_7 (LogicCell40) carryin -> carryout: 0.278 ns
+    14.974 ns net_31385 (v_SB_DFFE_Q_15_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[3])
+        t273 (ICE_CARRY_IN_MUX) carryinitin -> carryinitout: 0.556 ns
+        lc40_7_14_0 (LogicCell40) carryin -> carryout: 0.278 ns
+    15.808 ns net_31466 (v_SB_DFFE_Q_15_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_CARRY_CI_CO)
+        lc40_7_14_1 (LogicCell40) carryin -> carryout: 0.278 ns
+    16.086 ns net_31472 (v_SB_DFFE_Q_15_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO)
+        lc40_7_14_2 (LogicCell40) carryin -> carryout: 0.278 ns
+    16.364 ns net_31478 (v_SB_DFFE_Q_15_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO)
+        lc40_7_14_3 (LogicCell40) carryin -> carryout: 0.278 ns
+    16.642 ns net_31484 (dig[6]_SB_DFFESR_Q_R_SB_LUT4_O_I2[3])
+        lc40_7_14_4 (LogicCell40) carryin -> carryout: 0.278 ns
+    16.921 ns net_31490 (v_SB_DFFE_Q_19_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[3])
+        lc40_7_14_5 (LogicCell40) carryin -> carryout: 0.278 ns
+    17.199 ns net_31496 (dig[7]_SB_DFFESR_Q_R_SB_LUT4_O_I2[3])
+        lc40_7_14_6 (LogicCell40) carryin -> carryout: 0.278 ns
+    17.477 ns net_31502 (v_SB_DFFE_Q_7_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_CARRY_CO_CI)
+        lc40_7_14_7 (LogicCell40) carryin -> carryout: 0.278 ns
+    17.755 ns net_31508 (v_SB_DFFE_Q_7_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[3])
+        t274 (ICE_CARRY_IN_MUX) carryinitin -> carryinitout: 0.556 ns
+        lc40_7_15_0 (LogicCell40) carryin -> carryout: 0.278 ns
+    18.589 ns net_31589 (v_SB_DFFE_Q_6_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3)
+        lc40_7_15_1 (LogicCell40) carryin -> carryout: 0.278 ns
+    18.867 ns net_31595 (v_SB_DFFE_Q_5_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3)
+        lc40_7_15_2 (LogicCell40) carryin -> carryout: 0.278 ns
+    19.146 ns net_31601 (v_SB_DFFE_Q_4_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[3])
+        lc40_7_15_3 (LogicCell40) carryin -> carryout: 0.278 ns
+    19.424 ns net_31607 (v_SB_DFFE_Q_3_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3)
+        lc40_7_15_4 (LogicCell40) carryin -> carryout: 0.278 ns
+    19.702 ns net_31613 (v_SB_DFFE_Q_2_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3)
+        lc40_7_15_5 (LogicCell40) carryin -> carryout: 0.278 ns
+    19.980 ns net_31619 (v_SB_DFFE_Q_1_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3)
+        lc40_7_15_6 (LogicCell40) carryin -> carryout: 0.278 ns
+    20.258 ns net_31625 (v_SB_DFFESR_Q_1_D_SB_LUT4_O_I3_SB_CARRY_CO_CI)
+        lc40_7_15_7 (LogicCell40) carryin -> carryout: 0.278 ns
+    20.536 ns net_31631 (v_SB_DFFESR_Q_1_D_SB_LUT4_O_I3)
+        t275 (ICE_CARRY_IN_MUX) carryinitin -> carryinitout: 0.556 ns
+        lc40_7_16_0 (LogicCell40) carryin -> carryout: 0.278 ns
+    21.371 ns net_31712 (v_SB_DFFESR_Q_D_SB_LUT4_O_I3)
+        lc40_7_16_1 (LogicCell40) carryin -> carryout: 0.278 ns
+    21.649 ns net_31718 (v_SB_DFFESR_Q_2_D_SB_LUT4_O_I3)
+        lc40_7_16_2 (LogicCell40) carryin -> carryout: 0.278 ns
+    21.927 ns net_31724 ($nextpnr_ICESTORM_LC_6$I3)
+        inmux_7_16_31724_31734 (InMux) I -> O: 0.662 ns
+        lc40_7_16_3 (LogicCell40) in3 -> lcout: 0.874 ns
+    23.463 ns net_28096 (st_SB_LUT4_I3_1_O[1])
+        odrv_7_16_28096_31423 (Odrv4) I -> O: 0.649 ns
+        t2119 (Span4Mux_v4) I -> O: 0.649 ns
+        t2121 (Span4Mux_v1) I -> O: 0.344 ns
+        t2120 (LocalMux) I -> O: 1.099 ns
+        inmux_8_7_34410_34449 (InMux) I -> O: 0.662 ns
+        lc40_8_7_2 (LogicCell40) in0 -> lcout: 1.285 ns
+    28.152 ns net_30534 (dig[26]_SB_LUT4_I1_1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I2[0])
+        t2206 (LocalMux) I -> O: 1.099 ns
+        inmux_9_6_38138_38151 (InMux) I -> O: 0.662 ns
+        lc40_9_6_1 (LogicCell40) in0 -> lcout: 1.285 ns
+    31.198 ns net_34241 (dig[26]_SB_LUT4_I1_1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_O)
+        odrv_9_6_34241_34384 (Odrv4) I -> O: 0.649 ns
+        t2611 (Span4Mux_v4) I -> O: 0.649 ns
+        t2610 (Span4Mux_v4) I -> O: 0.649 ns
+        t2609 (Span4Mux_v3) I -> O: 0.583 ns
+        t2608 (LocalMux) I -> O: 1.099 ns
+        inmux_8_17_35649_35669 (InMux) I -> O: 0.662 ns
+        t401 (CascadeMux) I -> O: 0.000 ns
+    35.489 ns net_35669_cascademuxed
+        lc40_8_17_0 (LogicCell40) in2 [setup]: 0.861 ns
+    36.350 ns net_31762 (dig[6][1])
+
+Resolvable net names on path:
+     1.491 ns ..  3.252 ns di[3]
+     4.537 ns ..  7.530 ns dig[22]_SB_LUT4_I3_O[0]
+     8.735 ns .. 10.497 ns dig[26]_SB_LUT4_I1_1_O_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_1_I3[1]
+    11.702 ns .. 13.464 ns v_SB_DFFE_Q_19_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[2]
+    14.139 ns .. 14.139 ns v_SB_DFFE_Q_18_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[3]
+    14.417 ns .. 14.417 ns v_SB_DFFE_Q_17_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[3]
+    14.695 ns .. 14.695 ns v_SB_DFFE_Q_16_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[3]
+    14.974 ns .. 15.530 ns v_SB_DFFE_Q_15_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[3]
+    15.808 ns .. 15.808 ns v_SB_DFFE_Q_15_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_CARRY_CI_CO
+    16.086 ns .. 16.086 ns v_SB_DFFE_Q_15_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO
+    16.364 ns .. 16.364 ns v_SB_DFFE_Q_15_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO
+    16.642 ns .. 16.642 ns dig[6]_SB_DFFESR_Q_R_SB_LUT4_O_I2[3]
+    16.921 ns .. 16.921 ns v_SB_DFFE_Q_19_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[3]
+    17.199 ns .. 17.199 ns dig[7]_SB_DFFESR_Q_R_SB_LUT4_O_I2[3]
+    17.477 ns .. 17.477 ns v_SB_DFFE_Q_7_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_CARRY_CO_CI
+    17.755 ns .. 18.311 ns v_SB_DFFE_Q_7_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[3]
+    18.589 ns .. 18.589 ns v_SB_DFFE_Q_6_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3
+    18.867 ns .. 18.867 ns v_SB_DFFE_Q_5_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3
+    19.146 ns .. 19.146 ns v_SB_DFFE_Q_4_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I2[3]
+    19.424 ns .. 19.424 ns v_SB_DFFE_Q_3_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3
+    19.702 ns .. 19.702 ns v_SB_DFFE_Q_2_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3
+    19.980 ns .. 19.980 ns v_SB_DFFE_Q_1_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_I3
+    20.258 ns .. 20.258 ns v_SB_DFFESR_Q_1_D_SB_LUT4_O_I3_SB_CARRY_CO_CI
+    20.536 ns .. 21.093 ns v_SB_DFFESR_Q_1_D_SB_LUT4_O_I3
+    21.371 ns .. 21.371 ns v_SB_DFFESR_Q_D_SB_LUT4_O_I3
+    21.649 ns .. 21.649 ns v_SB_DFFESR_Q_2_D_SB_LUT4_O_I3
+    21.927 ns .. 22.589 ns $nextpnr_ICESTORM_LC_6$I3
+    23.463 ns .. 26.867 ns st_SB_LUT4_I3_1_O[1]
+    28.152 ns .. 29.913 ns dig[26]_SB_LUT4_I1_1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_I2[0]
+    31.198 ns .. 35.489 ns dig[26]_SB_LUT4_I1_1_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_O
+                  lcout -> dig[6][1]
+
+Total number of logic levels: 30
+Total path delay: 36.35 ns (27.51 MHz)
+

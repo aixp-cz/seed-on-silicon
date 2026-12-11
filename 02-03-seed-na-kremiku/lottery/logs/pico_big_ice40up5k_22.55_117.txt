@@ -1,0 +1,40 @@
+Info: 	               SB_IO:       3/     39     7%
+Info: 	               SB_GB:       8/      8   100%
+Info: 	        ICESTORM_PLL:       0/      1     0%
+Info: 	         SB_WARMBOOT:       0/      1     0%
+Info: 	        ICESTORM_DSP:       0/      8     0%
+Info: 	      ICESTORM_HFOSC:       0/      1     0%
+Info: 	      ICESTORM_LFOSC:       0/      1     0%
+Info: 	              SB_I2C:       0/      2     0%
+Info: 	              SB_SPI:       0/      2     0%
+Info: 	              IO_I3C:       0/      2     0%
+Info: 	         SB_LEDDA_IP:       0/      1     0%
+Info: 	         SB_RGBA_DRV:       0/      1     0%
+Info: 	      ICESTORM_SPRAM:       0/      4     0%
+Info: 	      SB_FILTER_50NS:       0/      2     0%
+
+Info: Placed 3 cells based on constraints.
+Info: Creating initial analytic placement for 3110 cells, random placement wirelen = 87184.
+Info:     at initial placer iter 0, wirelen = 1928
+Info:     at initial placer iter 1, wirelen = 1855
+Info:     at initial placer iter 2, wirelen = 1852
+Info:     at initial placer iter 3, wirelen = 1851
+Info: Running main analytical placer, max placement attempts per cell = 1793618.
+Info:     at iteration #1, type ALL: wirelen solved = 1852, spread = 32441, legal = 34580; time = 0.38s
+Info:     at iteration #2, type ALL: wirelen solved = 1901, spread = 28802, legal = 29711; time = 0.11s
+Info:     at iteration #3, type ALL: wirelen solved = 2636, spread = 26802, legal = 27827; time = 0.10s
+Info:     at iteration #4, type ALL: wirelen solved = 3626, spread = 21834, legal = 23385; time = 0.10s
+Info:     at iteration #5, type ALL: wirelen solved = 5058, spread = 20311, legal = 21966; time = 0.11s
+Info:     at iteration #6, type ALL: wirelen solved = 5740, spread = 20279, legal = 22176; time = 0.10s
+Info:     at iteration #7, type ALL: wirelen solved = 7072, spread = 19893, legal = 21117; time = 0.09s
+Info:     at iteration #8, type ALL: wirelen solved = 7711, spread = 18139, legal = 19587; time = 0.09s
+Info:     at iteration #9, type ALL: wirelen solved = 7956, spread = 17772, legal = 19298; time = 0.09s
+Info:     at iteration #10, type ALL: wirelen solved = 8516, spread = 18211, legal = 19342; time = 0.09s
+Info:     at iteration #11, type ALL: wirelen solved = 9039, spread = 16947, legal = 18693; time = 0.09s
+Info:     at iteration #12, type ALL: wirelen solved = 9155, spread = 17469, legal = 18945; time = 0.09s
+Info:     at iteration #13, type ALL: wirelen solved = 9791, spread = 16188, legal = 18003; time = 0.09s
+Info:     at iteration #14, type ALL: wirelen solved = 10113, spread = 16230, legal = 17336; time = 0.09s
+Info:     at iteration #15, type ALL: wirelen solved = 10637, spread = 16258, legal = 17441; time = 0.09s
+Info:     at iteration #16, type ALL: wirelen solved = 11095, spread = 15312, legal = 17034; time = 0.09s
+Info:     at iteration #17, type ALL: wirelen solved = 10984, spread = 15707, legal = 17808; time = 0.10s
+Info:     at iteration #18, type ALL: wirelen solved = 10959, spread = 15545, legal = 17579; time = 0.09s

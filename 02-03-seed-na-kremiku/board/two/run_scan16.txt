@@ -1,0 +1,37 @@
+     48.0 MHz oken= 5 sumE=     0 maxE=    0 s_chybou=0
+     50.2 MHz oken= 5 sumE=     0 maxE=    0 s_chybou=0
+     51.8 MHz oken= 5 sumE=     0 maxE=    0 s_chybou=0
+     53.2 MHz oken= 5 sumE=     0 maxE=    0 s_chybou=0
+     54.8 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+     56.2 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+     57.8 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+     59.2 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+     60.8 MHz oken= 5 sumE=     0 maxE=    0 s_chybou=0
+     62.2 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+     63.8 MHz oken= 5 sumE=     0 maxE=    0 s_chybou=0
+     65.2 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+     67.5 MHz oken= 5 sumE=   118 maxE=   30 s_chybou=5
+     69.0 MHz oken= 6 sumE=   942 maxE=  182 s_chybou=6
+     70.5 MHz oken= 6 sumE=  3894 maxE=  674 s_chybou=6
+     72.0 MHz oken= 5 sumE= 19077 maxE= 3861 s_chybou=5
+     73.5 MHz oken= 6 sumE= 68004 maxE=11574 s_chybou=6
+     75.0 MHz oken= 5 sumE=136510 maxE=27546 s_chybou=5
+     76.5 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+     78.0 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+     79.5 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+     81.0 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+     82.5 MHz oken= 5 sumE=163840 maxE=32768 s_chybou=5
+     84.0 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+     85.5 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+     87.0 MHz oken= 5 sumE=163840 maxE=32768 s_chybou=5
+     88.5 MHz oken= 5 sumE=163840 maxE=32768 s_chybou=5
+     90.0 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+     91.5 MHz oken= 5 sumE=163840 maxE=32768 s_chybou=5
+     93.0 MHz oken= 5 sumE=163840 maxE=32768 s_chybou=5
+     94.5 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+     96.0 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+     97.5 MHz oken= 5 sumE=163840 maxE=32768 s_chybou=5
+     99.0 MHz oken= 5 sumE=163840 maxE=32768 s_chybou=5
+    100.5 MHz oken= 5 sumE=163840 maxE=32768 s_chybou=5
+    102.0 MHz oken= 5 sumE=163840 maxE=32768 s_chybou=5
+scan seed 16 hotov: 36 bodu

@@ -1,0 +1,40 @@
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source x.q_SB_DFF_Q_D_SB_LUT4_O_LC.O
+Info:    routing  3.70  5.09 Net dout$SB_IO_OUT (15,6) -> (13,0)
+Info:                          Sink dout$sb_io.D_OUT_0
+Info:                          Defined in:
+Info:                               top_pico_default.v:1.41-1.45
+Info: 1.39 ns logic, 3.70 ns routing
+
+ERROR: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 26.53 MHz (FAIL at 27.49 MHz)
+
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 4.93 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 5.09 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 9 endpoint(s)
+Info:          + represents [1,9) endpoint(s)
+Info: [ -1311,    375) |+
+Info: [   375,   2061) |+
+Info: [  2061,   3747) |+
+Info: [  3747,   5433) |*+
+Info: [  5433,   7119) |***+
+Info: [  7119,   8805) |*+
+Info: [  8805,  10491) |**+
+Info: [ 10491,  12177) |***+
+Info: [ 12177,  13863) |*****+
+Info: [ 13863,  15549) |******+
+Info: [ 15549,  17235) |**********+
+Info: [ 17235,  18921) |*************+
+Info: [ 18921,  20607) |****************+
+Info: [ 20607,  22293) |***************+
+Info: [ 22293,  23979) |**********************+
+Info: [ 23979,  25665) |************************************************************ 
+Info: [ 25665,  27351) |**************+
+Info: [ 27351,  29037) |**********+
+Info: [ 29037,  30723) |*********************+
+Info: [ 30723,  32409) |***********************************+
+0 warnings, 1 error
+
+Info: Program finished normally.

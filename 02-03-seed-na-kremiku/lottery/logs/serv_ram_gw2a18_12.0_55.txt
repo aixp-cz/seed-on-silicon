@@ -1,0 +1,40 @@
+Info:                          Sink core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.I0
+Info:                          Defined in:
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:169.9-169.11
+Info:      logic  0.10  7.82 Source core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.O
+Info:    routing  0.49  8.32 Net core.rf_ram.rdata_DFF_Q_D (9,1) -> (6,1)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_passthrough_lut$.I3
+Info:      logic  0.37  8.69 Source core.rf_ram.rdata_DFF_Q_passthrough_lut$.F
+Info:    routing  0.00  8.69 Net core.rf_ram.rdata_DFF_Q$conn$D (6,1) -> (6,1)
+Info:                          Sink core.rf_ram.rdata_DFF_Q.D
+Info:      setup  0.04  8.73 Source core.rf_ram.rdata_DFF_Q.D
+Info: 3.21 ns logic, 5.51 ns routing
+
+Info: Max frequency for clock 'core.cpu.cpu.alu.clk': 114.61 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 74608,  75023) |*+
+Info: [ 75023,  75438) |*****+
+Info: [ 75438,  75853) |********+
+Info: [ 75853,  76268) |***+
+Info: [ 76268,  76683) |***+
+Info: [ 76683,  77098) |**+
+Info: [ 77098,  77513) |*******+
+Info: [ 77513,  77928) |*****************+
+Info: [ 77928,  78343) |****************************** 
+Info: [ 78343,  78758) |**********************+
+Info: [ 78758,  79173) |**********************+
+Info: [ 79173,  79588) |**************+
+Info: [ 79588,  80003) |********************************************************+
+Info: [ 80003,  80418) |************************************************************ 
+Info: [ 80418,  80833) |************+
+Info: [ 80833,  81248) |*******+
+Info: [ 81248,  81663) |*********+
+Info: [ 81663,  82078) |********************************************+
+Info: [ 82078,  82493) |**********************************************************+
+Info: [ 82493,  82908) |**********************************+
+
+Info: Program finished normally.

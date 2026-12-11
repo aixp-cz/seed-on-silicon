@@ -1,0 +1,68 @@
+// Reading input .pcf file..
+// Reading input .asc file..
+// Reading 5k chipdb file..
+// Creating timing netlist..
+
+icetime topological timing analysis report
+==========================================
+
+Report for net_16830:
+---------------------
+
+        loop-start at net_16830
+        t1311 (LocalMux) I -> O: 1.099 ns
+        inmux_4_15_20702_20746 (InMux) I -> O: 0.662 ns
+        lc40_4_15_3 (LogicCell40) in0 -> lcout: 1.285 ns
+1000011.284 ns net_16826 (r2.s[5])
+        t1307 (LocalMux) I -> O: 1.099 ns
+        inmux_4_15_20714_20743 (InMux) I -> O: 0.662 ns
+        lc40_4_15_2 (LogicCell40) in3 -> lcout: 0.874 ns
+1000013.920 ns net_16825 (r2.s[6])
+        t1306 (LocalMux) I -> O: 1.099 ns
+        inmux_4_14_20574_20629 (InMux) I -> O: 0.662 ns
+        lc40_4_14_4 (LogicCell40) in0 -> lcout: 1.285 ns
+1000016.966 ns net_16704 (r2.s[7])
+        t1301 (LocalMux) I -> O: 1.099 ns
+        inmux_4_14_20600_20649 (InMux) I -> O: 0.662 ns
+        t190 (CascadeMux) I -> O: 0.000 ns
+        lc40_4_14_7 (LogicCell40) in2 -> lcout: 1.205 ns
+1000019.933 ns net_16707 (r2.o)
+        t1302 (LocalMux) I -> O: 1.099 ns
+        inmux_4_15_20710_20752 (InMux) I -> O: 0.662 ns
+        lc40_4_15_4 (LogicCell40) in0 -> lcout: 1.285 ns
+1000022.979 ns net_16827 (r2.s[0])
+        t1308 (LocalMux) I -> O: 1.099 ns
+        inmux_3_15_16884_16930 (InMux) I -> O: 0.662 ns
+        lc40_3_15_5 (LogicCell40) in3 -> lcout: 0.874 ns
+1000025.615 ns net_12997 (r2.s[1])
+        t1094 (LocalMux) I -> O: 1.099 ns
+        inmux_3_15_16885_16936 (InMux) I -> O: 0.662 ns
+        lc40_3_15_6 (LogicCell40) in3 -> lcout: 0.874 ns
+1000002.636 ns net_12998 (r2.s[2])
+        t1095 (LocalMux) I -> O: 1.099 ns
+        inmux_4_15_20701_20761 (InMux) I -> O: 0.662 ns
+        lc40_4_15_5 (LogicCell40) in3 -> lcout: 0.874 ns
+1000005.271 ns net_16828 (r2.s[3])
+        t1309 (LocalMux) I -> O: 1.099 ns
+        inmux_4_15_20716_20772 (InMux) I -> O: 0.662 ns
+        t192 (CascadeMux) I -> O: 0.000 ns
+        lc40_4_15_7 (LogicCell40) in2 -> lcout: 1.205 ns
+1000008.238 ns net_16830 (r2.s[4])
+        t1311 (LocalMux) I [setup]: 0.000 ns
+1000008.238 ns seg_4_15_local_g0_7_20702
+
+Resolvable net names on path:
+1000008.238 ns ..1000010.000 ns r2.s[4]
+1000011.284 ns ..1000013.046 ns r2.s[5]
+1000013.920 ns ..1000015.682 ns r2.s[6]
+1000016.966 ns ..1000018.728 ns r2.s[7]
+1000019.933 ns ..1000021.695 ns r2.o
+1000022.979 ns ..1000024.741 ns r2.s[0]
+1000025.615 ns ..1000001.762 ns r2.s[1]
+1000002.636 ns ..1000004.397 ns r2.s[2]
+1000005.271 ns ..1000007.033 ns r2.s[3]
+1000008.238 ns ..1000008.238 ns r2.s[4]
+
+Total number of logic levels: 9
+Total path delay: 1000008.24 ns (0.00 MHz)
+

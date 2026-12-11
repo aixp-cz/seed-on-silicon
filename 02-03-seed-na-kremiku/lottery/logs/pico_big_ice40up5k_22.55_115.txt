@@ -1,0 +1,40 @@
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 1174, wirelen = 17116
+Info:   at iteration #5: temp = 0.000000, timing cost = 889, wirelen = 15248
+Info:   at iteration #10: temp = 0.000000, timing cost = 894, wirelen = 14695
+Info:   at iteration #15: temp = 0.000000, timing cost = 910, wirelen = 14403
+Info:   at iteration #20: temp = 0.000000, timing cost = 910, wirelen = 14345
+Info:   at iteration #24: temp = 0.000000, timing cost = 909, wirelen = 14297 
+Info: SA placement time 8.90s
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 20.55 MHz (FAIL at 22.55 MHz)
+
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 4.01 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 6.52 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 12 endpoint(s)
+Info:          + represents [1,12) endpoint(s)
+Info: [ -4326,  -2084) |+
+Info: [ -2084,    158) |*****+
+Info: [   158,   2400) |***+
+Info: [  2400,   4642) |*****+
+Info: [  4642,   6884) |***+
+Info: [  6884,   9126) |**+
+Info: [  9126,  11368) |******+
+Info: [ 11368,  13610) |*******+
+Info: [ 13610,  15852) |*********+
+Info: [ 15852,  18094) |*****+
+Info: [ 18094,  20336) |********+
+Info: [ 20336,  22578) |***********+
+Info: [ 22578,  24820) |********+
+Info: [ 24820,  27062) |*****************+
+Info: [ 27062,  29304) |****************************************+
+Info: [ 29304,  31546) |**************************************+
+Info: [ 31546,  33788) |********************************+
+Info: [ 33788,  36030) |***************************************+
+Info: [ 36030,  38272) |*************************************+
+Info: [ 38272,  40514) |************************************************************ 
+Info: Checksum: 0xcb0f4781

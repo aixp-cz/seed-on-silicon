@@ -1,0 +1,3 @@
+seed,f_set_mhz,f_achieved_mhz,fmax_clkf_mhz,lc,clk_constraint_mhz
+1,90,90.000,33.69,1139,34
+1,60,60.000,33.69,1139,34

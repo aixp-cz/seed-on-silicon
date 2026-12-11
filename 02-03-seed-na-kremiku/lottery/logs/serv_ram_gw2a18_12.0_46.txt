@@ -1,0 +1,40 @@
+Info:                          Sink core.rf_ram.rdata_DFF_Q_1_D_MUX2_LUT7_O.I0
+Info:                          Defined in:
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:163.9-163.11
+Info:      logic  0.10  8.26 Source core.rf_ram.rdata_DFF_Q_1_D_MUX2_LUT7_O.O
+Info:    routing  0.40  8.66 Net core.rf_ram.rdata_DFF_Q_1_D (11,1) -> (11,2)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_1_passthrough_lut$.I3
+Info:      logic  0.37  9.03 Source core.rf_ram.rdata_DFF_Q_1_passthrough_lut$.F
+Info:    routing  0.00  9.03 Net core.rf_ram.rdata_DFF_Q_1$conn$D (11,2) -> (11,2)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_1.D
+Info:      setup  0.04  9.07 Source core.rf_ram.rdata_DFF_Q_1.D
+Info: 3.43 ns logic, 5.64 ns routing
+
+Info: Max frequency for clock 'core.cpu.cpu.alu.clk': 110.27 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [ 74264,  74696) |*+
+Info: [ 74696,  75128) |*+
+Info: [ 75128,  75560) |*********+
+Info: [ 75560,  75992) |****************+
+Info: [ 75992,  76424) |******+
+Info: [ 76424,  76856) |*************+
+Info: [ 76856,  77288) |**********************************+
+Info: [ 77288,  77720) |********+
+Info: [ 77720,  78152) |******************+
+Info: [ 78152,  78584) |****************************+
+Info: [ 78584,  79016) |************************+
+Info: [ 79016,  79448) |********************+
+Info: [ 79448,  79880) |******************************+
+Info: [ 79880,  80312) |*****************************+
+Info: [ 80312,  80744) |***********************************************+
+Info: [ 80744,  81176) |********************************************+
+Info: [ 81176,  81608) |******************************+
+Info: [ 81608,  82040) |****************************+
+Info: [ 82040,  82472) |************************************************************ 
+Info: [ 82472,  82904) |**********************************************+
+
+Info: Program finished normally.

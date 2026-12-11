@@ -1,0 +1,40 @@
+Info: Critical path report for cross-domain path 'posedge clk$SB_IO_IN_$glb_clk' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source x.q_SB_DFF_Q_DFFLC.O
+Info:    routing  1.76  3.15 Net dout$SB_IO_OUT (13,1) -> (13,0)
+Info:                          Sink dout$sb_io.D_OUT_0
+Info:                          Defined in:
+Info:                               top_serv_ram.v:1.41-1.45
+Info: 1.39 ns logic, 1.76 ns routing
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 24.71 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 2.99 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 3.15 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 5 endpoint(s)
+Info:          + represents [1,5) endpoint(s)
+Info: [ 42867,  44728) |+
+Info: [ 44728,  46589) |+
+Info: [ 46589,  48450) |+
+Info: [ 48450,  50311) | 
+Info: [ 50311,  52172) |+
+Info: [ 52172,  54033) |+
+Info: [ 54033,  55894) |+
+Info: [ 55894,  57755) |**+
+Info: [ 57755,  59616) |*****+
+Info: [ 59616,  61477) |******+
+Info: [ 61477,  63338) |***********+
+Info: [ 63338,  65199) |********+
+Info: [ 65199,  67060) |***+
+Info: [ 67060,  68921) |**********************+
+Info: [ 68921,  70782) |**************************+
+Info: [ 70782,  72643) |**********************+
+Info: [ 72643,  74504) |*********+
+Info: [ 74504,  76365) |*******+
+Info: [ 76365,  78226) |*********************************************************+
+Info: [ 78226,  80087) |************************************************************ 
+
+Info: Program finished normally.

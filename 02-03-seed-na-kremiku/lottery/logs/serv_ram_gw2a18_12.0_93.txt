@@ -1,0 +1,40 @@
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.27  6.74 Source core.cpu.o_rf_raddr_DFFR_Q_2_D_ALU_SUM_CIN_ALU_COUT_SUM_LUT2_I0_F_MUX2_LUT5_I0_O_MUX2_LUT5_O.O
+Info:    routing  0.72  7.46 Net core.cpu.o_rf_raddr_DFFR_Q_2_D_ALU_SUM_CIN_ALU_COUT_SUM_LUT2_I0_F_MUX2_LUT5_I0_O[2] (15,3) -> (15,3)
+Info:                          Sink core.cpu.o_rf_raddr_DFFR_Q_RESET_LUT4_F.I2
+Info:                          Defined in:
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.46  7.92 Source core.cpu.o_rf_raddr_DFFR_Q_RESET_LUT4_F.F
+Info:    routing  1.15  9.07 Net core.cpu.o_rf_raddr_DFFR_Q_RESET (15,3) -> (9,6)
+Info:                          Sink core.cpu.rf_ram_if.rcnt_DFFR_Q.RESET
+Info:      setup  0.04  9.11 Source core.cpu.rf_ram_if.rcnt_DFFR_Q.RESET
+Info: 2.92 ns logic, 6.19 ns routing
+
+Info: Max frequency for clock 'core.cpu.cpu.alu.clk': 109.77 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 74223,  74657) |**+
+Info: [ 74657,  75091) |**+
+Info: [ 75091,  75525) |***********+
+Info: [ 75525,  75959) |***********+
+Info: [ 75959,  76393) |*+
+Info: [ 76393,  76827) |**+
+Info: [ 76827,  77261) |**********+
+Info: [ 77261,  77695) |**************************+
+Info: [ 77695,  78129) |*****************+
+Info: [ 78129,  78563) |*****************+
+Info: [ 78563,  78997) |**********************************+
+Info: [ 78997,  79431) |**********+
+Info: [ 79431,  79865) |**********************************+
+Info: [ 79865,  80299) |************************************************************ 
+Info: [ 80299,  80733) |**************************************+
+Info: [ 80733,  81167) |********+
+Info: [ 81167,  81601) |**********+
+Info: [ 81601,  82035) |**********************************************+
+Info: [ 82035,  82469) |*********************************************************+
+Info: [ 82469,  82903) |****************************************+
+
+Info: Program finished normally.

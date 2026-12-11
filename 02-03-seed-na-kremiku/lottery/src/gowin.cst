@@ -1,0 +1,3 @@
+IO_LOC "clk" H11;
+IO_LOC "din" J14;
+IO_LOC "dout" R7;

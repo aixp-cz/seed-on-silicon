@@ -1,0 +1,40 @@
+Info:                          Sink core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.S0
+Info:                          Defined in:
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.27  7.69 Source core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.O
+Info:    routing  0.49  8.19 Net core.rf_ram.rdata_DFF_Q_D (9,1) -> (5,1)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_passthrough_lut$.I3
+Info:      logic  0.37  8.56 Source core.rf_ram.rdata_DFF_Q_passthrough_lut$.F
+Info:    routing  0.00  8.56 Net core.rf_ram.rdata_DFF_Q$conn$D (5,1) -> (5,1)
+Info:                          Sink core.rf_ram.rdata_DFF_Q.D
+Info:      setup  0.04  8.60 Source core.rf_ram.rdata_DFF_Q.D
+Info: 3.70 ns logic, 4.89 ns routing
+
+Info: Max frequency for clock 'core.cpu.cpu.alu.clk': 116.33 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 74737,  75146) |*+
+Info: [ 75146,  75555) |**+
+Info: [ 75555,  75964) |*****+
+Info: [ 75964,  76373) |*************+
+Info: [ 76373,  76782) |*****+
+Info: [ 76782,  77191) |*******+
+Info: [ 77191,  77600) |******************+
+Info: [ 77600,  78009) |*******************+
+Info: [ 78009,  78418) |****************************+
+Info: [ 78418,  78827) |*****************+
+Info: [ 78827,  79236) |**************+
+Info: [ 79236,  79645) |***********+
+Info: [ 79645,  80054) |*******************************+
+Info: [ 80054,  80463) |************************************************************ 
+Info: [ 80463,  80872) |***************************************+
+Info: [ 80872,  81281) |********+
+Info: [ 81281,  81690) |***************+
+Info: [ 81690,  82099) |******************************************+
+Info: [ 82099,  82508) |********************************************************+
+Info: [ 82508,  82917) |********************************+
+
+Info: Program finished normally.

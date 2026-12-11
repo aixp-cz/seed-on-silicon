@@ -1,0 +1,24 @@
+
+8. Printing statistics.
+
+=== top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     2193 wires
+     5457 wire bits
+     2193 public wires
+     5457 public wire bits
+        3 ports
+        3 port bits
+     3515 cells
+      409   SB_CARRY
+      248   SB_DFF
+      408   SB_DFFE
+      280   SB_DFFESR
+       11   SB_DFFESS
+       73   SB_DFFSR
+        1   SB_DFFSS
+     2081   SB_LUT4
+        4   SB_RAM40_4K
+

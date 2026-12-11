@@ -1,0 +1,40 @@
+Info:                          Sink core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.S0
+Info:                          Defined in:
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.27  7.85 Source core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.O
+Info:    routing  0.67  8.52 Net core.rf_ram.rdata_DFF_Q_D (8,3) -> (9,7)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_passthrough_lut$.I3
+Info:      logic  0.37  8.89 Source core.rf_ram.rdata_DFF_Q_passthrough_lut$.F
+Info:    routing  0.00  8.89 Net core.rf_ram.rdata_DFF_Q$conn$D (9,7) -> (9,7)
+Info:                          Sink core.rf_ram.rdata_DFF_Q.D
+Info:      setup  0.04  8.93 Source core.rf_ram.rdata_DFF_Q.D
+Info: 3.70 ns logic, 5.22 ns routing
+
+Info: Max frequency for clock 'core.cpu.cpu.alu.clk': 112.04 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 74408,  74833) |+
+Info: [ 74833,  75258) |*******+
+Info: [ 75258,  75683) |************+
+Info: [ 75683,  76108) |***+
+Info: [ 76108,  76533) |*+
+Info: [ 76533,  76958) |*********+
+Info: [ 76958,  77383) |*******+
+Info: [ 77383,  77808) |********************+
+Info: [ 77808,  78233) |**************+
+Info: [ 78233,  78658) |*****************+
+Info: [ 78658,  79083) |****************************+
+Info: [ 79083,  79508) |***************+
+Info: [ 79508,  79933) |******************************+
+Info: [ 79933,  80358) |****************************************** 
+Info: [ 80358,  80783) |************************************+
+Info: [ 80783,  81208) |********************+
+Info: [ 81208,  81633) |*******+
+Info: [ 81633,  82058) |*************************************+
+Info: [ 82058,  82483) |************************************************************ 
+Info: [ 82483,  82908) |*************************************+
+
+Info: Program finished normally.

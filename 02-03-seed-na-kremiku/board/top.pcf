@@ -1,0 +1,6 @@
+set_io clk12 35
+set_io tx 6
+set_io rx 4
+set_io led_r 39
+set_io led_g 40
+set_io led_b 41

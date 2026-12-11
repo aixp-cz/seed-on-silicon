@@ -1,0 +1,35 @@
+ABOUT_ME.*
+KICKOFF.md
+KICKOFF2.md
+setup.sh
+setup.ps1
+tools/
+.playwright-mcp/
+FPGA*.md
+__pycache__/
+# publikace: klony cizích jader (obnovitelné podle cores/MANIFEST.md)
+04-procesory-na-desky/cores/*
+!04-procesory-na-desky/cores/MANIFEST.md
+04-procesory-na-desky/demo/verilog-6502/
+# publikace: velké mezivýsledky překladu (netlisty, textové bitstreamy, bitstreamy Gowin)
+04-procesory-na-desky/results/**/*.json
+04-procesory-na-desky/results/**/*.asc
+04-procesory-na-desky/results/**/*.fs
+04-procesory-na-desky/results_f200/**/*.json
+04-procesory-na-desky/results_f200/**/*.asc
+04-procesory-na-desky/results_f200/**/*.fs
+04-procesory-na-desky/gowin/*.json
+04-procesory-na-desky/demo/demo.json
+04-procesory-na-desky/demo-serv/demo.json
+*.vvp
+# publikace 02-03: klony cizích jader (PicoRV32, SERV; viz lottery/DESIGNS.md)
+02-03-seed-na-kremiku/lottery/src/picorv32/
+02-03-seed-na-kremiku/lottery/src/serv/
+# publikace 02-03: velké mezivýsledky překladu (netlisty, bitstreamy, logy, SDF)
+02-03-seed-na-kremiku/**/*.json
+02-03-seed-na-kremiku/**/*.asc
+02-03-seed-na-kremiku/**/*.fs
+02-03-seed-na-kremiku/**/*.bin
+02-03-seed-na-kremiku/**/*.log
+02-03-seed-na-kremiku/**/*.ylog
+02-03-seed-na-kremiku/**/*.sdf

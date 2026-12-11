@@ -1,0 +1,112 @@
+// Reading input .pcf file..
+// Reading input .asc file..
+// Reading 5k chipdb file..
+// Creating timing netlist..
+
+icetime topological timing analysis report
+==========================================
+
+Report for net_14716:
+---------------------
+
+        loop-start at net_14716
+        t1178 (LocalMux) I -> O: 1.099 ns
+        inmux_3_29_18596_18663 (InMux) I -> O: 0.662 ns
+        t137 (CascadeMux) I -> O: 0.000 ns
+        lc40_3_29_7 (LogicCell40) in2 -> lcout: 1.205 ns
+1000005.934 ns net_14721 (r3.s[4])
+        t1183 (LocalMux) I -> O: 1.099 ns
+        inmux_3_29_18609_18651 (InMux) I -> O: 0.662 ns
+        t136 (CascadeMux) I -> O: 0.000 ns
+        lc40_3_29_5 (LogicCell40) in2 -> lcout: 1.205 ns
+1000008.900 ns net_14719 (r3.s[5])
+        t1181 (LocalMux) I -> O: 1.099 ns
+        inmux_3_29_18607_18658 (InMux) I -> O: 0.662 ns
+        lc40_3_29_6 (LogicCell40) in3 -> lcout: 0.874 ns
+1000011.536 ns net_14720 (r3.s[6])
+        t1182 (LocalMux) I -> O: 1.099 ns
+        inmux_3_29_18616_18625 (InMux) I -> O: 0.662 ns
+        lc40_3_29_1 (LogicCell40) in0 -> lcout: 1.285 ns
+1000014.582 ns net_14715 (r3.s[7])
+        t1177 (LocalMux) I -> O: 1.099 ns
+        inmux_3_29_18587_18644 (InMux) I -> O: 0.662 ns
+        lc40_3_29_4 (LogicCell40) in1 -> lcout: 1.232 ns
+1000017.576 ns net_14718 (r3.s[8])
+        t1180 (LocalMux) I -> O: 1.099 ns
+        inmux_3_30_18713_18751 (InMux) I -> O: 0.662 ns
+        lc40_3_30_1 (LogicCell40) in3 -> lcout: 0.874 ns
+1000020.211 ns net_14838 (r3.s[9])
+        t1186 (LocalMux) I -> O: 1.099 ns
+        inmux_4_30_22549_22618 (InMux) I -> O: 0.662 ns
+        lc40_4_30_7 (LogicCell40) in3 -> lcout: 0.874 ns
+1000022.847 ns net_18675 (r3.s[10])
+        t1530 (LocalMux) I -> O: 1.099 ns
+        inmux_4_30_22571_22582 (InMux) I -> O: 0.662 ns
+        lc40_4_30_1 (LogicCell40) in3 -> lcout: 0.874 ns
+1000025.483 ns net_18669 (r3.s[11])
+        t1528 (LocalMux) I -> O: 1.099 ns
+        inmux_4_29_22418_22458 (InMux) I -> O: 0.662 ns
+        t183 (CascadeMux) I -> O: 0.000 ns
+        lc40_4_29_1 (LogicCell40) in2 -> lcout: 1.205 ns
+1000028.449 ns net_18546 (r3.s[12])
+        t1518 (LocalMux) I -> O: 1.099 ns
+        inmux_4_29_22434_22492 (InMux) I -> O: 0.662 ns
+        lc40_4_29_7 (LogicCell40) in0 -> lcout: 1.285 ns
+1000031.496 ns net_18552 (r3.s[13])
+        t1524 (LocalMux) I -> O: 1.099 ns
+        inmux_5_29_26263_26302 (InMux) I -> O: 0.662 ns
+        lc40_5_29_3 (LogicCell40) in3 -> lcout: 0.874 ns
+1000034.131 ns net_22379 (r3.s[14])
+        t1733 (LocalMux) I -> O: 1.099 ns
+        inmux_5_29_26267_26282 (InMux) I -> O: 0.662 ns
+        lc40_5_29_0 (LogicCell40) in1 -> lcout: 1.232 ns
+1000037.125 ns net_22376 (r3.s[15])
+        t1731 (LocalMux) I -> O: 1.099 ns
+        inmux_5_29_26256_26311 (InMux) I -> O: 0.662 ns
+        lc40_5_29_5 (LogicCell40) in0 -> lcout: 1.285 ns
+1000040.171 ns net_22381 (r3.o)
+        t1734 (LocalMux) I -> O: 1.099 ns
+        inmux_5_29_26261_26288 (InMux) I -> O: 0.662 ns
+        lc40_5_29_1 (LogicCell40) in1 -> lcout: 1.232 ns
+1000043.164 ns net_22377 (r3.s[0])
+        t1732 (LocalMux) I -> O: 1.099 ns
+        inmux_5_29_26265_26320 (InMux) I -> O: 0.662 ns
+        lc40_5_29_6 (LogicCell40) in3 -> lcout: 0.874 ns
+1000045.800 ns net_22382 (r3.s[1])
+        odrv_5_29_22382_18686 (Odrv4) I -> O: 0.649 ns
+        t1737 (LocalMux) I -> O: 1.099 ns
+        inmux_3_29_18590_18621 (InMux) I -> O: 0.662 ns
+        t134 (CascadeMux) I -> O: 0.000 ns
+        lc40_3_29_0 (LogicCell40) in2 -> lcout: 1.205 ns
+1000049.415 ns net_14714 (r3.s[2])
+        t1176 (LocalMux) I -> O: 1.099 ns
+        inmux_3_29_18586_18633 (InMux) I -> O: 0.662 ns
+        t135 (CascadeMux) I -> O: 0.000 ns
+        lc40_3_29_2 (LogicCell40) in2 -> lcout: 1.205 ns
+1000002.967 ns net_14716 (r3.s[3])
+        t1178 (LocalMux) I [setup]: 0.000 ns
+1000002.967 ns seg_3_29_local_g1_2_18596
+
+Resolvable net names on path:
+1000002.967 ns ..1000004.728 ns r3.s[3]
+1000005.934 ns ..1000007.695 ns r3.s[4]
+1000008.900 ns ..1000010.662 ns r3.s[5]
+1000011.536 ns ..1000013.298 ns r3.s[6]
+1000014.582 ns ..1000016.344 ns r3.s[7]
+1000017.576 ns ..1000019.337 ns r3.s[8]
+1000020.211 ns ..1000021.973 ns r3.s[9]
+1000022.847 ns ..1000024.608 ns r3.s[10]
+1000025.483 ns ..1000027.244 ns r3.s[11]
+1000028.449 ns ..1000030.211 ns r3.s[12]
+1000031.496 ns ..1000033.257 ns r3.s[13]
+1000034.131 ns ..1000035.893 ns r3.s[14]
+1000037.125 ns ..1000038.886 ns r3.s[15]
+1000040.171 ns ..1000041.932 ns r3.o
+1000043.164 ns ..1000044.926 ns r3.s[0]
+1000045.800 ns ..1000048.210 ns r3.s[1]
+1000049.415 ns ..1000001.762 ns r3.s[2]
+1000002.967 ns ..1000002.967 ns r3.s[3]
+
+Total number of logic levels: 17
+Total path delay: 1000002.97 ns (0.00 MHz)
+

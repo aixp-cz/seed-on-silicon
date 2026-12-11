@@ -1,0 +1,110 @@
+// Reading input .pcf file..
+// Reading input .asc file..
+// Reading 5k chipdb file..
+// Creating timing netlist..
+
+icetime topological timing analysis report
+==========================================
+
+Report for net_8921:
+--------------------
+
+        lc40_1_14_2 (LogicCell40) [clk] -> lcout: 1.491 ns
+     1.491 ns net_2815 (fp.lf[0])
+        t746 (LocalMux) I -> O: 1.099 ns
+        inmux_2_13_12813_12821 (InMux) I -> O: 0.662 ns
+        lc40_2_13_0 (LogicCell40) in1 -> carryout: 0.675 ns
+     3.928 ns net_12819 (fp.r_SB_DFFE_Q_30_D_SB_LUT4_O_I0[3])
+        lc40_2_13_1 (LogicCell40) carryin -> carryout: 0.278 ns
+     4.206 ns net_12825 (fp.r_SB_DFFE_Q_29_D_SB_LUT4_O_I0[3])
+        lc40_2_13_2 (LogicCell40) carryin -> carryout: 0.278 ns
+     4.484 ns net_12831 (fp.r_SB_DFFE_Q_28_D_SB_LUT4_O_I0[3])
+        lc40_2_13_3 (LogicCell40) carryin -> carryout: 0.278 ns
+     4.762 ns net_12837 (fp.r_SB_DFFE_Q_27_D_SB_LUT4_O_I0[3])
+        lc40_2_13_4 (LogicCell40) carryin -> carryout: 0.278 ns
+     5.040 ns net_12843 (fp.r_SB_DFFE_Q_26_D_SB_LUT4_O_I0[3])
+        lc40_2_13_5 (LogicCell40) carryin -> carryout: 0.278 ns
+     5.318 ns net_12849 (fp.r_SB_DFFE_Q_25_D_SB_LUT4_O_I0[3])
+        lc40_2_13_6 (LogicCell40) carryin -> carryout: 0.278 ns
+     5.596 ns net_12855 (fp.r_SB_DFFE_Q_24_D_SB_LUT4_O_I0[3])
+        lc40_2_13_7 (LogicCell40) carryin -> carryout: 0.278 ns
+     5.875 ns net_12861 (fp.r_SB_DFFE_Q_23_D_SB_LUT4_O_I0[3])
+        t8 (ICE_CARRY_IN_MUX) carryinitin -> carryinitout: 0.556 ns
+        lc40_2_14_0 (LogicCell40) carryin -> carryout: 0.278 ns
+     6.709 ns net_12942 (fp.r_SB_DFFE_Q_22_D_SB_LUT4_O_I0[3])
+        lc40_2_14_1 (LogicCell40) carryin -> carryout: 0.278 ns
+     6.987 ns net_12948 (fp.r_SB_DFFE_Q_21_D_SB_LUT4_O_I0[3])
+        lc40_2_14_2 (LogicCell40) carryin -> carryout: 0.278 ns
+     7.265 ns net_12954 (fp.r_SB_DFFE_Q_20_D_SB_LUT4_O_I0[3])
+        lc40_2_14_3 (LogicCell40) carryin -> carryout: 0.278 ns
+     7.543 ns net_12960 (fp.r_SB_DFFE_Q_19_D_SB_LUT4_O_I0[3])
+        lc40_2_14_4 (LogicCell40) carryin -> carryout: 0.278 ns
+     7.822 ns net_12966 (fp.r_SB_DFFE_Q_18_D_SB_LUT4_O_I0[3])
+        lc40_2_14_5 (LogicCell40) carryin -> carryout: 0.278 ns
+     8.100 ns net_12972 (fp.r_SB_DFFE_Q_17_D_SB_LUT4_O_I0[3])
+        lc40_2_14_6 (LogicCell40) carryin -> carryout: 0.278 ns
+     8.378 ns net_12978 (fp.r_SB_DFFE_Q_16_D_SB_LUT4_O_I0[3])
+        lc40_2_14_7 (LogicCell40) carryin -> carryout: 0.278 ns
+     8.656 ns net_12984 (fp.r_SB_DFFE_Q_15_D_SB_LUT4_O_I0[3])
+        t16 (ICE_CARRY_IN_MUX) carryinitin -> carryinitout: 0.556 ns
+        lc40_2_15_0 (LogicCell40) carryin -> carryout: 0.278 ns
+     9.490 ns net_13065 (fp.r_SB_DFFE_Q_14_D_SB_LUT4_O_I0[3])
+        lc40_2_15_1 (LogicCell40) carryin -> carryout: 0.278 ns
+     9.768 ns net_13071 (fp.r_SB_DFFE_Q_13_D_SB_LUT4_O_I0[3])
+        lc40_2_15_2 (LogicCell40) carryin -> carryout: 0.278 ns
+    10.047 ns net_13077 (fp.r_SB_DFFE_Q_12_D_SB_LUT4_O_I0[3])
+        lc40_2_15_3 (LogicCell40) carryin -> carryout: 0.278 ns
+    10.325 ns net_13083 (fp.r_SB_DFFE_Q_11_D_SB_LUT4_O_I0[3])
+        lc40_2_15_4 (LogicCell40) carryin -> carryout: 0.278 ns
+    10.603 ns net_13089 (fp.r_SB_DFFE_Q_10_D_SB_LUT4_O_I0[3])
+        lc40_2_15_5 (LogicCell40) carryin -> carryout: 0.278 ns
+    10.881 ns net_13095 (fp.r_SB_DFFE_Q_9_D_SB_LUT4_O_I0[3])
+        lc40_2_15_6 (LogicCell40) carryin -> carryout: 0.278 ns
+    11.159 ns net_13101 (fp.r_SB_DFFE_Q_8_D_SB_LUT4_O_I0[3])
+        lc40_2_15_7 (LogicCell40) carryin -> carryout: 0.278 ns
+    11.437 ns net_13107 (fp.r_SB_DFFE_Q_7_D_SB_LUT4_O_I0[3])
+        t23 (ICE_CARRY_IN_MUX) carryinitin -> carryinitout: 0.556 ns
+        lc40_2_16_0 (LogicCell40) carryin -> carryout: 0.278 ns
+    12.272 ns net_13188 (fp.r_SB_DFFE_Q_6_D_SB_LUT4_O_I0[3])
+        lc40_2_16_1 (LogicCell40) carryin -> carryout: 0.278 ns
+    12.550 ns net_13194 (fp.r_SB_DFFE_Q_5_D_SB_LUT4_O_I0[3])
+        inmux_2_16_13194_13204 (InMux) I -> O: 0.662 ns
+        lc40_2_16_2 (LogicCell40) in3 -> lcout: 0.874 ns
+    14.086 ns net_8921 (fp.r_SB_DFFE_Q_5_D)
+        odrv_2_16_8921_9089 (Odrv4) I [setup]: 0.000 ns
+    14.086 ns net_9089 (fp.r_SB_DFFE_Q_5_D)
+
+Resolvable net names on path:
+     1.491 ns ..  3.252 ns fp.lf[0]
+     3.928 ns ..  3.928 ns fp.r_SB_DFFE_Q_30_D_SB_LUT4_O_I0[3]
+     4.206 ns ..  4.206 ns fp.r_SB_DFFE_Q_29_D_SB_LUT4_O_I0[3]
+     4.484 ns ..  4.484 ns fp.r_SB_DFFE_Q_28_D_SB_LUT4_O_I0[3]
+     4.762 ns ..  4.762 ns fp.r_SB_DFFE_Q_27_D_SB_LUT4_O_I0[3]
+     5.040 ns ..  5.040 ns fp.r_SB_DFFE_Q_26_D_SB_LUT4_O_I0[3]
+     5.318 ns ..  5.318 ns fp.r_SB_DFFE_Q_25_D_SB_LUT4_O_I0[3]
+     5.596 ns ..  5.596 ns fp.r_SB_DFFE_Q_24_D_SB_LUT4_O_I0[3]
+     5.875 ns ..  6.431 ns fp.r_SB_DFFE_Q_23_D_SB_LUT4_O_I0[3]
+     6.709 ns ..  6.709 ns fp.r_SB_DFFE_Q_22_D_SB_LUT4_O_I0[3]
+     6.987 ns ..  6.987 ns fp.r_SB_DFFE_Q_21_D_SB_LUT4_O_I0[3]
+     7.265 ns ..  7.265 ns fp.r_SB_DFFE_Q_20_D_SB_LUT4_O_I0[3]
+     7.543 ns ..  7.543 ns fp.r_SB_DFFE_Q_19_D_SB_LUT4_O_I0[3]
+     7.822 ns ..  7.822 ns fp.r_SB_DFFE_Q_18_D_SB_LUT4_O_I0[3]
+     8.100 ns ..  8.100 ns fp.r_SB_DFFE_Q_17_D_SB_LUT4_O_I0[3]
+     8.378 ns ..  8.378 ns fp.r_SB_DFFE_Q_16_D_SB_LUT4_O_I0[3]
+     8.656 ns ..  9.212 ns fp.r_SB_DFFE_Q_15_D_SB_LUT4_O_I0[3]
+     9.490 ns ..  9.490 ns fp.r_SB_DFFE_Q_14_D_SB_LUT4_O_I0[3]
+     9.768 ns ..  9.768 ns fp.r_SB_DFFE_Q_13_D_SB_LUT4_O_I0[3]
+    10.047 ns .. 10.047 ns fp.r_SB_DFFE_Q_12_D_SB_LUT4_O_I0[3]
+    10.325 ns .. 10.325 ns fp.r_SB_DFFE_Q_11_D_SB_LUT4_O_I0[3]
+    10.603 ns .. 10.603 ns fp.r_SB_DFFE_Q_10_D_SB_LUT4_O_I0[3]
+    10.881 ns .. 10.881 ns fp.r_SB_DFFE_Q_9_D_SB_LUT4_O_I0[3]
+    11.159 ns .. 11.159 ns fp.r_SB_DFFE_Q_8_D_SB_LUT4_O_I0[3]
+    11.437 ns .. 11.993 ns fp.r_SB_DFFE_Q_7_D_SB_LUT4_O_I0[3]
+    12.272 ns .. 12.272 ns fp.r_SB_DFFE_Q_6_D_SB_LUT4_O_I0[3]
+    12.550 ns .. 13.212 ns fp.r_SB_DFFE_Q_5_D_SB_LUT4_O_I0[3]
+    14.086 ns .. 14.086 ns fp.r_SB_DFFE_Q_5_D
+                      O -> fp.r_SB_DFFE_Q_5_D
+
+Total number of logic levels: 27
+Total path delay: 14.09 ns (70.99 MHz)
+

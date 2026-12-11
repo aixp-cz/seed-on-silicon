@@ -1,0 +1,96 @@
+   259.200 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+   141.000 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+   192.000 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+   166.500 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+   177.000 MHz oken= 6 sumE=   139 maxE=   29 s_chybou=6
+   172.125 MHz oken= 6 sumE=     1 maxE=    1 s_chybou=1
+   174.000 MHz oken= 6 sumE=     4 maxE=    2 s_chybou=3
+   175.500 MHz oken= 6 sumE=    16 maxE=    5 s_chybou=6
+prah A = 177.000 MHz
+   175.500 MHz oken=14 sumE=    46 maxE=    6 s_chybou=14
+   174.000 MHz oken=14 sumE=    17 maxE=    3 s_chybou=11
+   172.125 MHz oken=14 sumE=     2 maxE=    1 s_chybou=2
+   169.714 MHz oken=14 sumE=     0 maxE=    0 s_chybou=0
+seed 133: A=177.000 B=172.125 bez_chyb=169.714 nahrani=12 108s []
+   259.200 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+   141.000 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+   192.000 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+   223.714 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+   204.429 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+   211.500 MHz oken= 6 sumE=    19 maxE=    7 s_chybou=6
+   219.857 MHz oken= 6 sumE= 39589 maxE= 6844 s_chybou=6
+   216.000 MHz oken= 6 sumE=  1037 maxE=  197 s_chybou=6
+prah A = 216.000 MHz
+   211.500 MHz oken=14 sumE=    27 maxE=    4 s_chybou=13
+   209.250 MHz oken=14 sumE=     3 maxE=    2 s_chybou=2
+   207.000 MHz oken=14 sumE=     0 maxE=    0 s_chybou=0
+seed 72: A=216.000 B=209.250 bez_chyb=207.000 nahrani=11 96s []
+   259.200 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+   141.000 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+   192.000 MHz oken= 6 sumE=     9 maxE=    3 s_chybou=5
+   223.714 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+   204.429 MHz oken= 6 sumE=117815 maxE=20010 s_chybou=6
+   198.000 MHz oken= 6 sumE=   161 maxE=   33 s_chybou=6
+   193.500 MHz oken= 6 sumE=    23 maxE=    8 s_chybou=6
+   195.750 MHz oken= 6 sumE=    63 maxE=   13 s_chybou=6
+prah A = 195.750 MHz
+   193.500 MHz oken=14 sumE=    42 maxE=    7 s_chybou=14
+   192.000 MHz oken=14 sumE=    18 maxE=    3 s_chybou=11
+   189.000 MHz oken=14 sumE=     3 maxE=    1 s_chybou=3
+   186.000 MHz oken=14 sumE=     0 maxE=    0 s_chybou=0
+seed 4: A=195.750 B=189.000 bez_chyb=186.000 nahrani=12 108s []
+   259.200 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+   141.000 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+   192.000 MHz oken= 6 sumE=  2032 maxE=  372 s_chybou=6
+   166.500 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+   177.000 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+   183.000 MHz oken= 6 sumE=     7 maxE=    2 s_chybou=5
+   186.000 MHz oken= 6 sumE=    16 maxE=    4 s_chybou=5
+   189.000 MHz oken= 6 sumE=   218 maxE=   42 s_chybou=6
+prah A = 189.000 MHz
+   186.000 MHz oken=14 sumE=    42 maxE=    8 s_chybou=12
+   184.500 MHz oken=14 sumE=    15 maxE=    3 s_chybou=9
+   183.000 MHz oken=14 sumE=     9 maxE=    3 s_chybou=6
+   181.286 MHz oken=14 sumE=     6 maxE=    2 s_chybou=5
+   178.875 MHz oken=14 sumE=     1 maxE=    1 s_chybou=1
+   177.000 MHz oken=14 sumE=     0 maxE=    0 s_chybou=0
+seed 141: A=189.000 B=178.875 bez_chyb=177.000 nahrani=14 181s []
+   259.200 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+   141.000 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+   192.000 MHz oken= 6 sumE=    11 maxE=    4 s_chybou=5
+   223.714 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+   204.429 MHz oken= 6 sumE= 49054 maxE= 8305 s_chybou=6
+   198.000 MHz oken= 6 sumE=  1189 maxE=  213 s_chybou=6
+   193.500 MHz oken= 6 sumE=    25 maxE=    6 s_chybou=6
+   195.750 MHz oken= 6 sumE=   125 maxE=   32 s_chybou=6
+prah A = 195.750 MHz
+   193.500 MHz oken=14 sumE=    47 maxE=    7 s_chybou=13
+   192.000 MHz oken=14 sumE=    17 maxE=    3 s_chybou=9
+   189.000 MHz oken=14 sumE=     0 maxE=    0 s_chybou=0
+seed 51: A=195.750 B=192.000 bez_chyb=189.000 nahrani=11 151s []
+   259.200 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+   141.000 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+   192.000 MHz oken= 6 sumE=   480 maxE=   91 s_chybou=6
+   166.500 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+   177.000 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+   183.000 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+   186.000 MHz oken= 6 sumE=     1 maxE=    1 s_chybou=1
+   189.000 MHz oken= 6 sumE=     7 maxE=    2 s_chybou=5
+prah A = 192.000 MHz
+   189.000 MHz oken=14 sumE=    11 maxE=    2 s_chybou=7
+   186.000 MHz oken=14 sumE=     0 maxE=    0 s_chybou=0
+   184.500 MHz oken=14 sumE=     0 maxE=    0 s_chybou=0
+seed 95: A=192.000 B=189.000 bez_chyb=186.000 nahrani=11 161s []
+   259.200 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+   141.000 MHz oken= 6 sumE=     0 maxE=    0 s_chybou=0
+   192.000 MHz oken= 6 sumE=     3 maxE=    1 s_chybou=3
+   223.714 MHz oken= 6 sumE=196608 maxE=32768 s_chybou=6
+   204.429 MHz oken= 6 sumE= 69146 maxE=11684 s_chybou=6
+   198.000 MHz oken= 6 sumE=    89 maxE=   19 s_chybou=6
+   193.500 MHz oken= 6 sumE=     8 maxE=    4 s_chybou=5
+   195.750 MHz oken= 6 sumE=    35 maxE=    8 s_chybou=6
+prah A = 195.750 MHz
+   193.500 MHz oken=14 sumE=    15 maxE=    4 s_chybou=8
+   192.000 MHz oken=14 sumE=     5 maxE=    2 s_chybou=4
+   189.000 MHz oken=14 sumE=     0 maxE=    0 s_chybou=0
+seed 1: A=195.750 B=192.000 bez_chyb=189.000 nahrani=11 159s []

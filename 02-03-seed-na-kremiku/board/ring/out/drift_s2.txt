@@ -1,0 +1,9 @@
+PLL 279 276000 276002
+C12 279 12000 12002
+nuly: n 1255 max 0
+N=  3 n=35 mean=100.594 MHz sd=25.2 kHz drift(posl/prvni tretina)=+307 ppm
+N=  5 n=35 mean=59.636 MHz sd=13.3 kHz drift(posl/prvni tretina)=-354 ppm
+N=  9 n=35 mean=33.965 MHz sd=5.8 kHz drift(posl/prvni tretina)=-139 ppm
+N= 17 n=35 mean=17.186 MHz sd=1.9 kHz drift(posl/prvni tretina)=-95 ppm
+N= 33 n=35 mean=8.961 MHz sd=1.3 kHz drift(posl/prvni tretina)=-223 ppm
+N= 65 n=34 mean=4.436 MHz sd=0.9 kHz drift(posl/prvni tretina)=-123 ppm

@@ -1,0 +1,40 @@
+Info:                          Sink core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.S0
+Info:                          Defined in:
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.27  8.05 Source core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.O
+Info:    routing  0.40  8.45 Net core.rf_ram.rdata_DFF_Q_D (14,1) -> (14,3)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_passthrough_lut$.I3
+Info:      logic  0.37  8.82 Source core.rf_ram.rdata_DFF_Q_passthrough_lut$.F
+Info:    routing  0.00  8.83 Net core.rf_ram.rdata_DFF_Q$conn$D (14,3) -> (14,3)
+Info:                          Sink core.rf_ram.rdata_DFF_Q.D
+Info:      setup  0.04  8.86 Source core.rf_ram.rdata_DFF_Q.D
+Info: 3.30 ns logic, 5.56 ns routing
+
+Info: Max frequency for clock 'core.cpu.cpu.alu.clk': 112.85 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [ 74472,  74894) |**+
+Info: [ 74894,  75316) |*******+
+Info: [ 75316,  75738) |**********+
+Info: [ 75738,  76160) |**+
+Info: [ 76160,  76582) |******+
+Info: [ 76582,  77004) |*****+
+Info: [ 77004,  77426) |*******+
+Info: [ 77426,  77848) |*********************+
+Info: [ 77848,  78270) |*************************************+
+Info: [ 78270,  78692) |*****************************+
+Info: [ 78692,  79114) |**********************+
+Info: [ 79114,  79536) |*****************+
+Info: [ 79536,  79958) |*****************************************+
+Info: [ 79958,  80380) |*******************************+
+Info: [ 80380,  80802) |********************************************+
+Info: [ 80802,  81224) |*******************************+
+Info: [ 81224,  81646) |**************+
+Info: [ 81646,  82068) |****************************************************+
+Info: [ 82068,  82490) |************************************************************ 
+Info: [ 82490,  82912) |**********************************************+
+
+Info: Program finished normally.

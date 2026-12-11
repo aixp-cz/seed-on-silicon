@@ -1,0 +1,40 @@
+Info:                          Sink core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.S0
+Info:                          Defined in:
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.27  8.24 Source core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.O
+Info:    routing  0.40  8.64 Net core.rf_ram.rdata_DFF_Q_D (11,1) -> (9,1)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_passthrough_lut$.I3
+Info:      logic  0.37  9.01 Source core.rf_ram.rdata_DFF_Q_passthrough_lut$.F
+Info:    routing  0.00  9.01 Net core.rf_ram.rdata_DFF_Q$conn$D (9,1) -> (9,1)
+Info:                          Sink core.rf_ram.rdata_DFF_Q.D
+Info:      setup  0.04  9.05 Source core.rf_ram.rdata_DFF_Q.D
+Info: 3.42 ns logic, 5.62 ns routing
+
+Info: Max frequency for clock 'core.cpu.cpu.alu.clk': 110.53 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 74286,  74718) |+
+Info: [ 74718,  75150) |+
+Info: [ 75150,  75582) |***+
+Info: [ 75582,  76014) |********+
+Info: [ 76014,  76446) |*********+
+Info: [ 76446,  76878) |*+
+Info: [ 76878,  77310) |*********+
+Info: [ 77310,  77742) |*****************+
+Info: [ 77742,  78174) |*****************+
+Info: [ 78174,  78606) |***********+
+Info: [ 78606,  79038) |*******************+
+Info: [ 79038,  79470) |*****************+
+Info: [ 79470,  79902) |********************+
+Info: [ 79902,  80334) |************************************************************ 
+Info: [ 80334,  80766) |*****************************+
+Info: [ 80766,  81198) |**********+
+Info: [ 81198,  81630) |***********+
+Info: [ 81630,  82062) |****************************************+
+Info: [ 82062,  82494) |*****************************************+
+Info: [ 82494,  82926) |*********************************+
+
+Info: Program finished normally.

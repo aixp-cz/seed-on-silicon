@@ -1,0 +1,40 @@
+Info:                          Sink core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.I1
+Info:                          Defined in:
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:169.13-169.15
+Info:      logic  0.10  8.55 Source core.rf_ram.rdata_DFF_Q_D_MUX2_LUT8_O.O
+Info:    routing  0.40  8.95 Net core.rf_ram.rdata_DFF_Q_D (7,6) -> (6,6)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_passthrough_lut$.I3
+Info:      logic  0.37  9.32 Source core.rf_ram.rdata_DFF_Q_passthrough_lut$.F
+Info:    routing  0.00  9.32 Net core.rf_ram.rdata_DFF_Q$conn$D (6,6) -> (6,6)
+Info:                          Sink core.rf_ram.rdata_DFF_Q.D
+Info:      setup  0.04  9.36 Source core.rf_ram.rdata_DFF_Q.D
+Info: 3.53 ns logic, 5.83 ns routing
+
+Info: Max frequency for clock 'core.cpu.cpu.alu.clk': 106.84 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 73973,  74420) |*+
+Info: [ 74420,  74867) |***+
+Info: [ 74867,  75314) |********+
+Info: [ 75314,  75761) |*********+
+Info: [ 75761,  76208) |***+
+Info: [ 76208,  76655) |*+
+Info: [ 76655,  77102) |**********+
+Info: [ 77102,  77549) |**********************************+
+Info: [ 77549,  77996) |********+
+Info: [ 77996,  78443) |**************+
+Info: [ 78443,  78890) |**********************+
+Info: [ 78890,  79337) |**********************+
+Info: [ 79337,  79784) |**********************+
+Info: [ 79784,  80231) |*****************************************+
+Info: [ 80231,  80678) |******************************************************+
+Info: [ 80678,  81125) |*************+
+Info: [ 81125,  81572) |*************+
+Info: [ 81572,  82019) |***********************************+
+Info: [ 82019,  82466) |************************************************************ 
+Info: [ 82466,  82913) |*****************************************+
+
+Info: Program finished normally.

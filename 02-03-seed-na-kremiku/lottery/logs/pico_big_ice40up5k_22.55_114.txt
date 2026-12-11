@@ -1,0 +1,40 @@
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 3.88 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 6.91 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 13 endpoint(s)
+Info:          + represents [1,13) endpoint(s)
+Info: [   -85,   1951) |*+
+Info: [  1951,   3987) |******+
+Info: [  3987,   6023) |****+
+Info: [  6023,   8059) |***+
+Info: [  8059,  10095) |**********+
+Info: [ 10095,  12131) |***+
+Info: [ 12131,  14167) |*******+
+Info: [ 14167,  16203) |***+
+Info: [ 16203,  18239) |****+
+Info: [ 18239,  20275) |******+
+Info: [ 20275,  22311) |**********+
+Info: [ 22311,  24347) |********+
+Info: [ 24347,  26383) |***********+
+Info: [ 26383,  28419) |*********************************+
+Info: [ 28419,  30455) |**********************************+
+Info: [ 30455,  32491) |***********************+
+Info: [ 32491,  34527) |*********************+
+Info: [ 34527,  36563) |***************************************+
+Info: [ 36563,  38599) |**********************+
+Info: [ 38599,  40635) |************************************************************ 
+Info: Checksum: 0xd6c4cc1c
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 12122 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |       68        931 |   68   931 |     11240|       2.39       2.39|
+Info:       2000 |      247       1752 |  179   821 |     10572|       1.07       3.46|
+Info:       3000 |      442       2557 |  195   805 |      9919|       1.01       4.47|
+Info:       4000 |      684       3263 |  242   706 |      9330|       0.73       5.20|
+Info:       5000 |     1058       3888 |  374   625 |      8948|       0.85       6.05|
+Info:       6000 |     1361       4585 |  303   697 |      8443|       0.91       6.96|

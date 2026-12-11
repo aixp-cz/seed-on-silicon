@@ -1,0 +1,40 @@
+Info:                          Sink core.rf_ram.rdata_DFF_Q_1_D_MUX2_LUT7_O.S0
+Info:                          Defined in:
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.27  8.10 Source core.rf_ram.rdata_DFF_Q_1_D_MUX2_LUT7_O.O
+Info:    routing  0.82  8.92 Net core.rf_ram.rdata_DFF_Q_1_D (8,1) -> (5,3)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_1_passthrough_lut$.I3
+Info:      logic  0.37  9.29 Source core.rf_ram.rdata_DFF_Q_1_passthrough_lut$.F
+Info:    routing  0.00  9.29 Net core.rf_ram.rdata_DFF_Q_1$conn$D (5,3) -> (5,3)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_1.D
+Info:      setup  0.04  9.33 Source core.rf_ram.rdata_DFF_Q_1.D
+Info: 3.72 ns logic, 5.61 ns routing
+
+Info: Max frequency for clock 'core.cpu.cpu.alu.clk': 107.19 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 74004,  74449) |+
+Info: [ 74449,  74894) |+
+Info: [ 74894,  75339) |+
+Info: [ 75339,  75784) |*+
+Info: [ 75784,  76229) |************+
+Info: [ 76229,  76674) |********+
+Info: [ 76674,  77119) |**+
+Info: [ 77119,  77564) |******************+
+Info: [ 77564,  78009) |********************+
+Info: [ 78009,  78454) |*********************+
+Info: [ 78454,  78899) |******************+
+Info: [ 78899,  79344) |************************+
+Info: [ 79344,  79789) |*************************+
+Info: [ 79789,  80234) |********************************************************+
+Info: [ 80234,  80679) |*************************+
+Info: [ 80679,  81124) |**********************+
+Info: [ 81124,  81569) |*************+
+Info: [ 81569,  82014) |************************************+
+Info: [ 82014,  82459) |************************************************************ 
+Info: [ 82459,  82904) |**************************************+
+
+Info: Program finished normally.

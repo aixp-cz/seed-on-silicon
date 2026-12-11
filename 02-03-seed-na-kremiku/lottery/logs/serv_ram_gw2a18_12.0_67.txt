@@ -1,0 +1,40 @@
+Info:                          Sink core.rf_ram.rdata_DFF_Q_1_D_MUX2_LUT7_O.S0
+Info:                          Defined in:
+Info:                               D:\servers\weby\aixp\_arena\claude\tools\oss-cad-suite\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.27  7.50 Source core.rf_ram.rdata_DFF_Q_1_D_MUX2_LUT7_O.O
+Info:    routing  0.43  7.93 Net core.rf_ram.rdata_DFF_Q_1_D (6,1) -> (5,1)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_1_passthrough_lut$.I3
+Info:      logic  0.37  8.30 Source core.rf_ram.rdata_DFF_Q_1_passthrough_lut$.F
+Info:    routing  0.00  8.30 Net core.rf_ram.rdata_DFF_Q_1$conn$D (5,1) -> (5,1)
+Info:                          Sink core.rf_ram.rdata_DFF_Q_1.D
+Info:      setup  0.04  8.34 Source core.rf_ram.rdata_DFF_Q_1.D
+Info: 3.12 ns logic, 5.22 ns routing
+
+Info: Max frequency for clock 'core.cpu.cpu.alu.clk': 119.92 MHz (PASS at 12.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 74994,  75390) |**+
+Info: [ 75390,  75786) |**+
+Info: [ 75786,  76182) |***************+
+Info: [ 76182,  76578) |***+
+Info: [ 76578,  76974) |**+
+Info: [ 76974,  77370) |*********+
+Info: [ 77370,  77766) |**********+
+Info: [ 77766,  78162) |*******************************+
+Info: [ 78162,  78558) |**********+
+Info: [ 78558,  78954) |*****************+
+Info: [ 78954,  79350) |***************************+
+Info: [ 79350,  79746) |***************************+
+Info: [ 79746,  80142) |**********************************+
+Info: [ 80142,  80538) |*******************************+
+Info: [ 80538,  80934) |**********************************+
+Info: [ 80934,  81330) |*************+
+Info: [ 81330,  81726) |**************+
+Info: [ 81726,  82122) |**************************************************+
+Info: [ 82122,  82518) |************************************************************ 
+Info: [ 82518,  82914) |*********************+
+
+Info: Program finished normally.
